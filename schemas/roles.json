@@ -1,0 +1,65 @@
+{
+  "name": "Roles",
+  "schema": {
+    "Domain": {
+      "dataSourceUrl": "collection://28ffe958-d92f-80b7-8cfd-000b60ae8bff",
+      "description": "",
+      "limit": 1,
+      "name": "Domain",
+      "propertyUrl": "collectionProperty://28ffe958-d92f-80b7-8cfd-000b60ae8bff/a3VScA",
+      "type": "relation"
+    },
+    "Is Mentor": {
+      "description": "",
+      "name": "Is Mentor",
+      "type": "checkbox"
+    },
+    "Job Codes": {
+      "dataSourceUrl": "collection://270fe958-d92f-8036-95fa-000bb32e6abe",
+      "description": "",
+      "limit": 1,
+      "name": "Job Codes",
+      "type": "relation"
+    },
+    "Lead": {
+      "description": "",
+      "name": "Lead",
+      "type": "rollup"
+    },
+    "Lead Notion Account": {
+      "description": "",
+      "name": "Lead Notion Account",
+      "type": "rollup"
+    },
+    "Minimum Required Level": {
+      "description": "",
+      "name": "Minimum Required Level",
+      "options": [
+        {
+          "color": "blue",
+          "description": "",
+          "name": "P1"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "P2"
+        },
+        {
+          "color": "brown",
+          "description": "",
+          "name": "P3"
+        }
+      ],
+      "type": "select"
+    },
+    "Role": {
+      "description": "",
+      "name": "Role",
+      "type": "title"
+    }
+  },
+  "url": "collection://1fdfe958-d92f-80ad-b3cc-000b342ef93d",
+  "notion_page_id": "1fdfe958-d92f-8021-a08e-c4cfb2b7766c",
+  "collection_id": "1fdfe958-d92f-80ad-b3cc-000b342ef93d"
+}

@@ -1,0 +1,132 @@
+{
+  "name": "Mentee Notes DB",
+  "schema": {
+    "(INTERNAL) Mentor Names": {
+      "codeUrl": "formulaCode://1e1fe958-d92f-80e3-9abd-000be43b013f/XWlgYg",
+      "description": "",
+      "name": "(INTERNAL) Mentor Names",
+      "type": "formula"
+    },
+    "Created time": {
+      "description": "",
+      "name": "Created time",
+      "type": "created_time"
+    },
+    "Did you meet?": {
+      "description": "",
+      "name": "Did you meet?",
+      "type": "checkbox"
+    },
+    "Mentee Card": {
+      "dataSourceUrl": "collection://23132296-8d41-4f47-ab79-24965c4bf0d9",
+      "description": "",
+      "limit": 1,
+      "name": "Mentee Card",
+      "propertyUrl": "collectionProperty://23132296-8d41-4f47-ab79-24965c4bf0d9/X2dfQQ",
+      "type": "relation"
+    },
+    "Mentor": {
+      "codeUrl": "formulaCode://1e1fe958-d92f-80e3-9abd-000be43b013f/XnxwZg",
+      "description": "",
+      "name": "Mentor",
+      "type": "formula"
+    },
+    "Name": {
+      "description": "",
+      "name": "Name",
+      "type": "title"
+    },
+    "PR Link": {
+      "description": "",
+      "name": "PR Link",
+      "type": "url"
+    },
+    "Project": {
+      "codeUrl": "formulaCode://1e1fe958-d92f-80e3-9abd-000be43b013f/RHlbUA",
+      "description": "",
+      "name": "Project",
+      "type": "formula"
+    },
+    "Role": {
+      "codeUrl": "formulaCode://1e1fe958-d92f-80e3-9abd-000be43b013f/VGA9ew",
+      "description": "",
+      "name": "Role",
+      "type": "formula"
+    },
+    "Term": {
+      "description": "",
+      "name": "Term",
+      "type": "rollup"
+    },
+    "Vibe": {
+      "description": "",
+      "name": "Vibe",
+      "options": [
+        {
+          "color": "green",
+          "name": "\ud83d\udc4d"
+        },
+        {
+          "color": "yellow",
+          "name": "\ud83d\udfe8"
+        },
+        {
+          "color": "red",
+          "name": "\ud83d\udc4e"
+        }
+      ],
+      "type": "select"
+    },
+    "Week": {
+      "description": "",
+      "name": "Week",
+      "options": [
+        {
+          "color": "blue",
+          "name": "Week 1"
+        },
+        {
+          "color": "gray",
+          "name": "Week 2"
+        },
+        {
+          "color": "purple",
+          "name": "Week 3"
+        },
+        {
+          "color": "orange",
+          "name": "Week 4"
+        },
+        {
+          "color": "green",
+          "name": "Week 5"
+        },
+        {
+          "color": "red",
+          "name": "Week 6"
+        },
+        {
+          "color": "pink",
+          "name": "Week 7"
+        },
+        {
+          "color": "yellow",
+          "name": "Week 8"
+        },
+        {
+          "color": "brown",
+          "name": "Week 9"
+        }
+      ],
+      "type": "select"
+    },
+    "\ud83d\udc36 DALI Members": {
+      "description": "",
+      "name": "\ud83d\udc36 DALI Members",
+      "type": "rollup"
+    }
+  },
+  "url": "collection://1e1fe958-d92f-80e3-9abd-000be43b013f",
+  "notion_page_id": null,
+  "collection_id": "1e1fe958-d92f-80e3-9abd-000be43b013f"
+}

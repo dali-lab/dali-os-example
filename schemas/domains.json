@@ -1,0 +1,70 @@
+{
+  "name": "Domains",
+  "schema": {
+    "Application Reviewers": {
+      "dataSourceUrl": "collection://8024ecc7-5316-4e74-b015-313ac30e3cd8",
+      "description": "",
+      "name": "Application Reviewers",
+      "propertyUrl": "collectionProperty://8024ecc7-5316-4e74-b015-313ac30e3cd8/X0xoRg",
+      "type": "relation"
+    },
+    "Application Reviewers DALI Email": {
+      "codeUrl": "formulaCode://28ffe958-d92f-80b7-8cfd-000b60ae8bff/PWpLbA",
+      "description": "",
+      "name": "Application Reviewers DALI Email",
+      "type": "formula"
+    },
+    "Domain Lead": {
+      "dataSourceUrl": "collection://8024ecc7-5316-4e74-b015-313ac30e3cd8",
+      "description": "",
+      "limit": 1,
+      "name": "Domain Lead",
+      "type": "relation"
+    },
+    "Domain Lead Notion Account": {
+      "description": "",
+      "name": "Domain Lead Notion Account",
+      "type": "rollup"
+    },
+    "Hiring Rubrics": {
+      "dataSourceUrl": "collection://2f1fe958-d92f-804e-88ab-000be58d8723",
+      "description": "",
+      "name": "Hiring Rubrics",
+      "propertyUrl": "collectionProperty://2f1fe958-d92f-804e-88ab-000be58d8723/VVl5UQ",
+      "type": "relation"
+    },
+    "Name": {
+      "description": "",
+      "name": "Name",
+      "type": "title"
+    },
+    "Number": {
+      "description": "",
+      "name": "Number",
+      "type": "number"
+    },
+    "Page ID": {
+      "codeUrl": "formulaCode://28ffe958-d92f-80b7-8cfd-000b60ae8bff/UnRxOw",
+      "description": "",
+      "name": "Page ID",
+      "type": "formula"
+    },
+    "Roles": {
+      "dataSourceUrl": "collection://1fdfe958-d92f-80ad-b3cc-000b342ef93d",
+      "description": "",
+      "name": "Roles",
+      "propertyUrl": "collectionProperty://1fdfe958-d92f-80ad-b3cc-000b342ef93d/P1RrRw",
+      "type": "relation"
+    },
+    "_interview_periods": {
+      "dataSourceUrl": "collection://2f3fe958-d92f-8022-845a-000b12eb4b65",
+      "description": "",
+      "name": "_interview_periods",
+      "propertyUrl": "collectionProperty://2f3fe958-d92f-8022-845a-000b12eb4b65/Tm5-bQ",
+      "type": "relation"
+    }
+  },
+  "url": "collection://28ffe958-d92f-80b7-8cfd-000b60ae8bff",
+  "notion_page_id": "28ffe958-d92f-8087-b964-d0d9d4097d91",
+  "collection_id": "28ffe958-d92f-80b7-8cfd-000b60ae8bff"
+}

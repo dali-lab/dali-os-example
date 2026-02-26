@@ -1,0 +1,1689 @@
+{
+  "icon": "\ud83d\udc36",
+  "name": "DALI Members",
+  "schema": {
+    "(DEPRECATED) Current Mentees": {
+      "dataSourceUrl": "collection://8024ecc7-5316-4e74-b015-313ac30e3cd8",
+      "description": "",
+      "name": "(DEPRECATED) Current Mentees",
+      "propertyUrl": "collectionProperty://8024ecc7-5316-4e74-b015-313ac30e3cd8/bGdwPQ",
+      "type": "relation"
+    },
+    "(DEPRECATED) Current Mentor": {
+      "dataSourceUrl": "collection://8024ecc7-5316-4e74-b015-313ac30e3cd8",
+      "description": "",
+      "name": "(DEPRECATED) Current Mentor",
+      "propertyUrl": "collectionProperty://8024ecc7-5316-4e74-b015-313ac30e3cd8/flVaUQ",
+      "type": "relation"
+    },
+    "(DEPRECATED) current project": {
+      "dataSourceUrl": "collection://127dae56-e7f7-4ef5-81ee-420ea3a837ad",
+      "description": "",
+      "name": "(DEPRECATED) current project",
+      "propertyUrl": "collectionProperty://127dae56-e7f7-4ef5-81ee-420ea3a837ad/aXhRaQ",
+      "type": "relation"
+    },
+    "(DEPRECATED) past projects": {
+      "dataSourceUrl": "collection://127dae56-e7f7-4ef5-81ee-420ea3a837ad",
+      "description": "",
+      "name": "(DEPRECATED) past projects",
+      "propertyUrl": "collectionProperty://127dae56-e7f7-4ef5-81ee-420ea3a837ad/aFV3Kw",
+      "type": "relation"
+    },
+    "(DEPRECATED) role": {
+      "description": "",
+      "name": "(DEPRECATED) role",
+      "options": [
+        {
+          "color": "purple",
+          "description": "",
+          "name": "des",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/YmZhN2U3MWEtN2RkOS00YWZhLWEzODUtMWY0Yjc3MzJkMWY2"
+        },
+        {
+          "color": "brown",
+          "description": "",
+          "name": "graphics",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/NTJiNDBiY2MtYTU2YS00ODNkLWIzMjgtMzY3ZTdiZDM2ZWZj"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "animator",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/NTg4MTAxMzEtNWI4ZC00NDFjLTk3MzUtOGYwOGQ0YjhkODJh"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "fullstack",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/MTI3NmRmNTctYWZlYy00OTZlLTk1ODYtNTAwNTU0OGVjMWJh"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "ar/vr",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/OGEwODMxODMtMjg0Zi00NjgwLWI2ZjUtOWJjOTUyNmIzZTM1"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "data",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/MzRmMGRmYTgtYmI3Yy00YWJiLTgyNzQtMDdiOWE1N2VjNDky"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "PM",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/N2RjMmUyMzEtMzlkNy00NzI1LTg1YjgtNzU4Yzc4MjYwNDBm"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "videographer",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/ZTE2OGJmOGQtNGIyYy00NjBjLWEwNTYtNWIyNTM0MzAxNWIw"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "writer",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/NGFkNmQyZjYtZmYyYi00YTM0LTlhOTgtOGFjODYyODk3YTk0"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "mentor",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/NTJmNTVlMzktMzRhZi00MmYwLWEwZWYtN2YwYTFlODU3ZjFl"
+        },
+        {
+          "color": "red",
+          "description": "",
+          "name": "core",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/NzFlZTllZjYtODRiOS00NTViLTk0MDUtMTM4MmUzYmFmMmFh"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "wisp",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/MDM1ZWFlODUtM2NiZi00MjYxLWI5MzYtNTdlYzFhYTQ3YjU3"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "lab assistant",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/NjA4MTgxYmUtYzEzYS00ZGUwLWFkNzQtYjUxMmIyMzY3OGRk"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "director",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/NWE2OWYxODItZjlkYy00YjYzLTk1MjYtM2I4NmI2MjYwY2I0"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "design manager",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/NDk2YWI2MTQtMGVmNy00YmVmLTk3YjEtM2ZkNzA4NjJjZjlh"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "program manager",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/NTBlYWJmODYtYWQyMS00NDM2LWIxODUtNjQ3YzdkYjE1NWE2"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "data science program manager",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/OWFlY2VmMGEtN2FkYi00ZTM0LWIxMDYtNzJjMGY4NWI0NTcy"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "program advisor",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/ODQ4NzA5MGQtOTE0Zi00MjRjLTk3OTctY2FkYmVlM2YwYTk2"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "faculty director",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/NzI3NDI2OGEtOTVkZi00YzQzLTgzNmYtNWEwNjY2ZTNjMDNj"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "technical fellow",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/NmUzZWM2OTAtMDU4Mi00Y2MwLTkwNzctNmUyNjg3MDIyNTRi"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "data team",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/YjBmY2ZiMTYtOWE0ZS00MDc2LTg2YzQtNTczMjZjYjI2NWFl"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "3D Modeler",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/OTA1ZDgxNmItYWNjOS00OWU5LTkyM2ItNTM4MmIyY2Q3ODEz"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "staff",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/MTk1MzUxOGYtZTVlMS00NGVmLWFhZDEtNTZlM2IxYjUwMzc4"
+        },
+        {
+          "color": "brown",
+          "description": "",
+          "name": "media",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/NTNlNzU4ZDktMWRjNS00MzA2LWE3YzgtNmZhZGUzZTY5YWI5"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "cto",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/YmNiY2YwMDItNThiZi00YzQ3LWE2MjktMjJjZDVhZGFmODdi"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "eejust",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/N2EwMGFmMTgtMzQ5Ny00ODI3LTljODAtZWMyODQ1NTQ0NWZl"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "dev",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/ZDdiN2IwMGItYzY1YS00ZDFjLTk4MjYtNzc5ODMwMDBiZjAz"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "engineering",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dj14Sg/ZjljMmFmM2EtMGNjNy00YWFhLTliZTUtNDdmZTMxYTRmNTIx"
+        }
+      ],
+      "type": "multi_select"
+    },
+    "(INTERNAL/DO NOT EDIT) Current Term": {
+      "description": "",
+      "name": "(INTERNAL/DO NOT EDIT) Current Term",
+      "type": "text"
+    },
+    "Continuing Education Credit Records": {
+      "dataSourceUrl": "collection://272fe958-d92f-80fa-b91f-000bd2dbba64",
+      "description": "",
+      "name": "Continuing Education Credit Records",
+      "propertyUrl": "collectionProperty://272fe958-d92f-80fa-b91f-000bd2dbba64/ck5uag",
+      "type": "relation"
+    },
+    "Current Project": {
+      "codeUrl": "formulaCode://8024ecc7-5316-4e74-b015-313ac30e3cd8/SURzVQ",
+      "description": "",
+      "name": "Current Project",
+      "type": "formula"
+    },
+    "Current Project Assignment": {
+      "codeUrl": "formulaCode://8024ecc7-5316-4e74-b015-313ac30e3cd8/VHxodw",
+      "description": "",
+      "name": "Current Project Assignment",
+      "type": "formula"
+    },
+    "Current Role": {
+      "codeUrl": "formulaCode://8024ecc7-5316-4e74-b015-313ac30e3cd8/RHNXdg",
+      "description": "",
+      "name": "Current Role",
+      "type": "formula"
+    },
+    "Date": {
+      "description": "",
+      "name": "Date",
+      "type": "date"
+    },
+    "Eligible Roles": {
+      "codeUrl": "formulaCode://8024ecc7-5316-4e74-b015-313ac30e3cd8/TT5JRg",
+      "description": "",
+      "name": "Eligible Roles",
+      "type": "formula"
+    },
+    "Has Continuing Ed Credit For This Term": {
+      "codeUrl": "formulaCode://8024ecc7-5316-4e74-b015-313ac30e3cd8/P29zXg",
+      "description": "",
+      "name": "Has Continuing Ed Credit For This Term",
+      "type": "formula"
+    },
+    "Hires": {
+      "dataSourceUrl": "collection://28ffe958-d92f-804b-8859-000ba1b21a20",
+      "description": "",
+      "name": "Hires",
+      "propertyUrl": "collectionProperty://28ffe958-d92f-804b-8859-000ba1b21a20/OnNzUQ",
+      "type": "relation"
+    },
+    "Levels": {
+      "codeUrl": "formulaCode://8024ecc7-5316-4e74-b015-313ac30e3cd8/PFx6VA",
+      "description": "",
+      "name": "Levels",
+      "type": "formula"
+    },
+    "Member Profile Card": {
+      "dataSourceUrl": "collection://28ffe958-d92f-8076-a80d-000b538d6534",
+      "description": "",
+      "name": "Member Profile Card",
+      "propertyUrl": "collectionProperty://28ffe958-d92f-8076-a80d-000b538d6534/QVReXg",
+      "type": "relation"
+    },
+    "Mentees": {
+      "codeUrl": "formulaCode://8024ecc7-5316-4e74-b015-313ac30e3cd8/emZXcg",
+      "description": "",
+      "name": "Mentees",
+      "type": "formula"
+    },
+    "Mentor": {
+      "codeUrl": "formulaCode://8024ecc7-5316-4e74-b015-313ac30e3cd8/VGJlcg",
+      "description": "",
+      "name": "Mentor",
+      "type": "formula"
+    },
+    "Mentor Name": {
+      "codeUrl": "formulaCode://8024ecc7-5316-4e74-b015-313ac30e3cd8/WUJrdQ",
+      "description": "",
+      "name": "Mentor Name",
+      "type": "formula"
+    },
+    "Mentorship Card": {
+      "dataSourceUrl": "collection://23132296-8d41-4f47-ab79-24965c4bf0d9",
+      "description": "",
+      "name": "Mentorship Card",
+      "propertyUrl": "collectionProperty://23132296-8d41-4f47-ab79-24965c4bf0d9/Q0pOag",
+      "type": "relation"
+    },
+    "Name": {
+      "description": "",
+      "name": "Name",
+      "type": "title"
+    },
+    "Number of Profiles": {
+      "codeUrl": "formulaCode://8024ecc7-5316-4e74-b015-313ac30e3cd8/PD1GbQ",
+      "description": "",
+      "name": "Number of Profiles",
+      "type": "formula"
+    },
+    "PM": {
+      "codeUrl": "formulaCode://8024ecc7-5316-4e74-b015-313ac30e3cd8/Y11IVQ",
+      "description": "",
+      "name": "PM",
+      "type": "formula"
+    },
+    "Past Projects": {
+      "codeUrl": "formulaCode://8024ecc7-5316-4e74-b015-313ac30e3cd8/QEF2Zw",
+      "description": "",
+      "name": "Past Projects",
+      "type": "formula"
+    },
+    "Phone": {
+      "description": "",
+      "name": "Phone",
+      "type": "rollup"
+    },
+    "Pine Badge": {
+      "dataSourceUrl": "collection://ab29a7b8-df93-49ff-8f1c-f1aa50c410b1",
+      "description": "",
+      "name": "Pine Badge",
+      "propertyUrl": "collectionProperty://ab29a7b8-df93-49ff-8f1c-f1aa50c410b1/eTxuPg",
+      "type": "relation"
+    },
+    "Project Assignment String": {
+      "codeUrl": "formulaCode://8024ecc7-5316-4e74-b015-313ac30e3cd8/W3xdbw",
+      "description": "",
+      "name": "Project Assignment String",
+      "type": "formula"
+    },
+    "Project Assignments": {
+      "dataSourceUrl": "collection://1fdfe958-d92f-801a-ab4e-000b58abbad4",
+      "description": "",
+      "name": "Project Assignments",
+      "propertyUrl": "collectionProperty://1fdfe958-d92f-801a-ab4e-000b58abbad4/dz90Wg",
+      "type": "relation"
+    },
+    "Reapps": {
+      "dataSourceUrl": "collection://299fe958-d92f-80cb-ba98-000bf2631fa8",
+      "description": "",
+      "name": "Reapps",
+      "propertyUrl": "collectionProperty://299fe958-d92f-80cb-ba98-000bf2631fa8/WVZHUQ",
+      "type": "relation"
+    },
+    "Reviewer for Domains": {
+      "dataSourceUrl": "collection://28ffe958-d92f-80b7-8cfd-000b60ae8bff",
+      "description": "",
+      "name": "Reviewer for Domains",
+      "propertyUrl": "collectionProperty://28ffe958-d92f-80b7-8cfd-000b60ae8bff/R1Q-bA",
+      "type": "relation"
+    },
+    "Scheduled Interviews": {
+      "dataSourceUrl": "collection://2a4fe958-d92f-80bc-97b0-000b87632456",
+      "description": "",
+      "name": "Scheduled Interviews",
+      "propertyUrl": "collectionProperty://2a4fe958-d92f-80bc-97b0-000b87632456/Vl5BOw",
+      "type": "relation"
+    },
+    "Slack User ID": {
+      "description": "",
+      "name": "Slack User ID",
+      "type": "text"
+    },
+    "Sprout Badge": {
+      "dataSourceUrl": "collection://ab29a7b8-df93-49ff-8f1c-f1aa50c410b1",
+      "description": "",
+      "name": "Sprout Badge",
+      "propertyUrl": "collectionProperty://ab29a7b8-df93-49ff-8f1c-f1aa50c410b1/am1LZQ",
+      "type": "relation"
+    },
+    "Terms in DALI": {
+      "codeUrl": "formulaCode://8024ecc7-5316-4e74-b015-313ac30e3cd8/empEYw",
+      "description": "",
+      "name": "Terms in DALI",
+      "type": "formula"
+    },
+    "Week 5 check-in": {
+      "description": "",
+      "name": "Week 5 check-in",
+      "type": "checkbox"
+    },
+    "_num_hired_roles": {
+      "codeUrl": "formulaCode://8024ecc7-5316-4e74-b015-313ac30e3cd8/QXRJdw",
+      "description": "",
+      "name": "_num_hired_roles",
+      "type": "formula"
+    },
+    "_terms_in_dali": {
+      "description": "",
+      "name": "_terms_in_dali",
+      "options": [
+        {
+          "color": "orange",
+          "description": "",
+          "name": "15F",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/ZGFkZjQwYWUtNjlkYS00NTQ5LWI5ZjAtMTliNDIwMmM4MzJj"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "16W",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/YTAyOGU0ZTctZTk4Ni00YjZkLWIyZDgtZmIyNzY5ODNkMTll"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "16F",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/NDJhYmQ5YzYtMjM2MC00ZWMzLWJkMDItZTU0ZTI3NmRjYzQ2"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "17W",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/ZjMxNjYyYTAtMzRiZC00MDUxLTgwMmQtOWExNzRhNjQ4NjQy"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "17S",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/YjU5ZWU5YzgtMzNkNS00ZTY5LTg1MWUtZTM1ZjgzNzUyMGU0"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "17X",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/YzUwMTQ3NDItNzNhZS00ZWMwLTkyNjgtNDUxZGQxNTZjODRh"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "17F",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/ZjY1ZGIwMjYtZDQ2Ny00ZDZhLTg2NTYtYWMyNzAyN2FkYTli"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "18W",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/NGU3YjQ0MjgtZTcxZC00YWY4LWE0MTMtMTVmNTMzM2RiZTI5"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "18S",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/Y2EzYzYyNjctMDRkZC00NjM3LTkxNjMtZjUwYWI2YjVlN2Fh"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "18X",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/ZTdiOWEwZTEtNzM3MC00MDkxLTkyZGQtMWQyZThjYjFkNTdj"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "18F",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/Y2NkMWI5OGYtNmIzNS00NTI3LWI2YzItOTIwZjU5Mzk3NGNj"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "19W",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/ZDM0YTViZWEtMGNkNy00MTdiLTkxZDUtZWRlMzMyZjE0OTM1"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "19S",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/NWIwOTBiMjItOWUxOS00NWUzLWFkNDgtYzQ1YzBmNTEwMjk5"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "19X",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/ZDcxMWFiZTItMjhmOC00YmE3LWI3MjAtNjQ3NmFlNWE1ZTE5"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "19F",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/NGQ0NjIwZDEtNGFmZi00MTUwLTkzOTQtOGQ5YjY1ZTZjNGZm"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "20W",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/ZjE4OTllNjItZDM3Yy00MDM2LTk4MzMtYzUzYTEyYjU1Zjg4"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "20S",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/ZWQ5Njk5ZTEtMDMzNi00Mjc2LWIyMmQtZDY5MTJkMmIwNjE2"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "20X",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/MWIxOTJiZjYtYmQ5Yi00ZDdlLTkzOGEtZWJjZjM0ZjYwN2Vj"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "20F",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/MGRlY2UxN2YtNWRiYS00NzkyLThiMTktODlhMWRlMTA4ZmY2"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "21W",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/MjFjYzcyNGItYjdmMS00MGRmLWFmYjctZWRjZDY3MmU3M2Fj"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "21S",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/NmIzY2ZjMTktZmU2YS00ZDE0LTkwYjktOTVhNGVmY2QzMzRj"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "21X",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/YmYzNDJjMTgtZTMwMS00MTViLWIyMjQtNmMwOWQwNzI2ZjI2"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "21F",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/OGYzMmE2ZGItMmViNC00MDBlLWI4ZmQtZTg3Y2NkOWI5MzY0"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "22W",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/NzVjODJjMDktYjkyNy00NzBmLWI2MDEtOGM5YTliZWEyOTYx"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "22S",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/YTI2ZDFiMDEtZTk5Yy00ZTcxLTg3ZjItNDMwODRmOWFkZjcy"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "22X",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/OTU0NmYzNDktNzZmNS00OWM5LTlhMzAtMTcyMWUzN2UzMDdh"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "22F",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/MDg5OWU1MDctOTYxYi00MzNlLWI0MTYtMWFjZTkyMDYzZWNl"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "23W",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/OWJkMjgzNzgtYjlhMC00ZjRhLTg0ZmQtNzMyMzBmMzJmOTU1"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "23S",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/OGYzZTY3MDEtZjhiOS00NGI4LWI1NGMtOWNmNmM2NDg0ZTNj"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "23X",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/NmZjNjA2ZDEtN2U2Yi00ZDhiLWExYzktNjJkMGY2MTQ5MGI3"
+        },
+        {
+          "color": "red",
+          "description": "",
+          "name": "23F",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/MTdiZDg1M2QtNGY5NC00Njc1LTliNWMtNGRmN2YyMmIyYTll"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "24W",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/XT5qag"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "24S",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/MGIyMTYyNGEtNTUwZi00ZWVjLWE1MmUtYjczYWI0NTRkZTg5"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "24X",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/NjQ2MDNjOGMtZDYxMi00NGU2LWEwNzUtNzJhNDQ3ZjcyOTdk"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "24F",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/MWIzM2IzZWMtZWViZS00NjgwLTljNGItOGI5ODBiOTEzOTNk"
+        },
+        {
+          "color": "brown",
+          "description": "",
+          "name": "25W",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/YmRlNjkzYWUtNTRjOS00MDdhLThiNGMtMmUwOTRiNmRjZWJi"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "25S",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/NTQzMjhkMWItMmJmYy00OTIzLTg2YTEtZWY4NGRhODg4MTgy"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "25X",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/MDUwMmMyNjMtZWNiYi00M2QzLWExYjYtZDZhYzdkYTViYTJi"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "16X",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/OGFlODFiMWQtY2ZjMy00ZWI5LTlhNjgtMTljZmViNTk0MzQ5"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "16S",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/NjVjNjFiMTctM2IzMC00MjhjLTg4ZjMtOTUxMjkxMjViN2Rk"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "25F",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/ZjFjZjBiMTMtY2MwNy00ZDQwLWE0YTgtZDkyZjY0YTc3MjQ5"
+        },
+        {
+          "color": "brown",
+          "description": "",
+          "name": "26W",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/ODU2NTIyM2QtMWVjMy00NjVlLTg3NTAtZDlmODRlNjM5NDcy"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "26S",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/MTZhNGRhYzItODJiNS00MGVjLWExMGQtZjkyZDQ4MGU1MjI0"
+        },
+        {
+          "color": "brown",
+          "description": "",
+          "name": "26X",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/NmUxODgyMmEtOGFkZC00YThjLTgxNTgtMDFhNGVlZDBmMDM0"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "26F",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/MjUzNWI2NDYtNmQ3Mi00NTUwLWFhZjQtYzBkN2RiMGRhMjQ5"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "35f",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/NChLTQ/MmFiMzE2ZjYtMjRmMS00NGVlLThhYmUtN2RkNmQ3YjU5ZTQ3"
+        }
+      ],
+      "type": "multi_select"
+    },
+    "alumni networking email": {
+      "description": "",
+      "name": "alumni networking email",
+      "type": "email"
+    },
+    "alumni status": {
+      "description": "",
+      "name": "alumni status",
+      "options": [
+        {
+          "color": "purple",
+          "description": "",
+          "name": "alum",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/MzUyOTZkMmYtOTVmYS00NDdhLWJmNDItNDY4ZWY2MWQ1YWE0/OGY2MGU2ZTEtODUwYy00MTcwLWIwZTUtMTJhMGY5MTQ3MjEy"
+        }
+      ],
+      "type": "multi_select"
+    },
+    "calendly": {
+      "description": "",
+      "name": "calendly",
+      "type": "url"
+    },
+    "core role": {
+      "description": "",
+      "name": "core role",
+      "options": [
+        {
+          "color": "brown",
+          "description": "",
+          "name": "Hiring Lead & Chair",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/NjA0MjdhNTAtMDI5MS00MDQ0LTkxOGMtMGFmNDQ5YjBlM2U1"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "Partner Relations Lead & Chair",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/NThiMWRlNDctNTIzYS00NzA5LTg3NDEtNWNhZGEzNzEzZjdk"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "des lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/MWRhOTBjZjItYjFhOS00YzU2LWE4NDctNmIwOWMxNWIzMzlj"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "Dev Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/Nzg2NTUzZGEtNzRjYS00MGQ0LWI3MjQtNTBiMDg0NjNjNzMx"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "PM Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/ZDJlYTAyYzItMDkzNC00NTEyLWJmNmEtOTMwMTdhMzJjOGI3"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "AR/VR Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/OTQwZTA3NTUtNjNiOC00YTJiLWJlZDAtOWI5OTRiNjU1Mjgz"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "Animation Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/NmIxZjI5NzQtYWM2Mi00YWZkLWExMWMtN2ZiNGU2NjZiMWMx"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "Data Science Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/MjcxN2I5NjMtZTVlNy00Y2YwLWE2MDItYzMzZjRmZTQ4NWQy"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "events lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/ZThlYzNjOTUtMTUzNC00YzcxLTk1OWMtNWMwOGEzMDM0MDRm"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "workshops/mini series Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/N2EwODRmMWEtNDBiMS00Y2UzLWI5ODctZGIxOTE4Yjg3MmQw"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "WISP lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/MjVmZjVjMDQtOTZjZS00ODQ1LWI2NTQtYjZlY2QxYTdjMDgz"
+        },
+        {
+          "color": "brown",
+          "description": "",
+          "name": "social lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/YmM1ZTJlN2MtMGUyZS00NTc0LWFjOTMtMTI2OGQzNGVjZTY5"
+        },
+        {
+          "color": "red",
+          "description": "",
+          "name": "professional/alumni lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/YmNmNzFkNDgtYWY4Zi00ZGM1LWJlNDItYzE5ZDQ4N2M5ODkw"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "Production Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/NGI5MjYyNDAtNDU2NC00MTFhLWEyNTgtOTY1MzAzZjA1OGMy"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "Automations Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/Y2EzMTY5YzQtZjY5Ny00MDg3LTk0YzMtMmYxMGNmOWNiNDc4"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "Marketing Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/MjdiNWI0ZjItZGM1Ny00YWMyLTgwODItMDcxNzYwZTk0ZTJk"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "Mentorship Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/OGRmOWQ4YmQtZGRlOC00NzA1LTg5ZTctZTQwMTlmNWRlNDNi"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "Professional Development Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/ZDU2NzNiZTAtNjFmZS00ZTU4LTg4NWItNDYwMDdkZmM2M2Ji"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "Outreach Chair",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/MGUwNGY5YWUtMzJjMC00NzA4LWI1MmItZTI3MTAwZGZiMzA3"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "Alumni Relations Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/NTkxNWE3ZjQtMGFjOS00MzgxLWJjNjQtMDM3ZDU4Y2Y0NzZi"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "Accessibility Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/ODdjOWJkN2EtNmRkNi00MTNiLThkMTAtMjA0NzJlNTJhNTEy"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "mini series lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/OWY4OWRkNDYtODVlMy00MWQ3LWEyODItNWU4ZTk0YjY3YzNj"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "Workshops Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/NTRiODEwOGYtZWQ2My00OWNhLWI5NjctMjlhY2M3NmJiNTU0"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "Full-Stack Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/MmM3NDhjNTYtYTE5NS00NTBkLTkxZGQtN2ZkYzk0MmE1YzI2"
+        },
+        {
+          "color": "red",
+          "description": "",
+          "name": "Graphics Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/Y2ZhMGJmYWMtNTM4Yi00MWZiLWFlMTEtNWRiNTdlYTMzYzQy"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "UI/UX Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/YTBmZTNlYTEtNTcwOC00MWFmLWJlOTItNGY0ZTg1MGI2NjQz"
+        },
+        {
+          "color": "brown",
+          "description": "",
+          "name": "Digital Arts Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/ODA3OTQzMmEtN2I3Ni00ZWIzLWFhYzctZWE5YzZmNDVhOGNj"
+        },
+        {
+          "color": "red",
+          "description": "",
+          "name": "Education Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/ZGZhODczYTktYjYwYi00ZTY0LThhZjAtOTQwNWVjMTRkOGRk"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "DEI Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/NTdiMzJlNmYtNTZmYS00YWQ2LWFkNzMtNDQzZDM5ZWMyZjY5"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "Engagement Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/ZTFiNGM1NWMtNjFiZS00NmQ2LWI1NmItNzkzMTU4Y2JkZmMz"
+        },
+        {
+          "color": "red",
+          "description": "",
+          "name": "Project Sourcing Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/YjkwYTA2MTItYWI5OC00ODAzLThiNWEtYWM0Yjk1OWFlMGEx"
+        },
+        {
+          "color": "brown",
+          "description": "",
+          "name": "Dev Operations Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/NDc3ODE2ODctZWMyNi00ZTIwLWE0ZDQtOWQxOTkzZmM1YWVm"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "Project Delivery Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/OTQ1NDkyMGYtNTg3OC00MzNkLThjMTAtM2NkNTBhYTE0MzA2"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "Partner Relations Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/MmM5YzA4OGUtNmJmNS00YzU1LTgzOTYtYzMyMTA5MTk5NzZk"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "PM",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/ZjUyOTJiYWYtOWViZC00MThiLTk4YjAtNjBmZWNmY2FlODkz"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "Outreach Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/MWI1NzNhNTgtNzFiNi00MzUyLTk1MTktOWFiMTg0N2ZkNDIx"
+        },
+        {
+          "color": "red",
+          "description": "",
+          "name": "ERAS Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/NzExMDNmODgtNjFhZi00Nzg3LWIyNzEtNTIwODgzNjhiODZi"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "EE Just Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/ZTI5Njk1NDItZTljOC00MmY1LTliYWMtMmZmNTliNWJmMjQy"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "Core Lead",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dk9NYA/MmUwNTNkMjQtNDg4NS00MjgzLTllMTQtZDhjNjljMDgyNDVj"
+        }
+      ],
+      "type": "multi_select"
+    },
+    "courses": {
+      "description": "",
+      "name": "courses",
+      "options": [
+        {
+          "color": "purple",
+          "description": "",
+          "name": "cosc1",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/ODNiNTkzMTYtMjM0My00NGQ5LThjMjYtMTllOTdiMDRhYWJk"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "cosc10",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/NDAxMzY1MDktM2ZhNy00ZTZiLWIzMzAtOWJlZjY5NjJhNDlh"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "cosc22",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/ZjMxYWVmMWUtODhhMy00NzBkLTgwMTktZTIzMGIzMjBkZTNl"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "cosc23",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/YmVhMDc2YTgtOTk2NS00ODM3LThiZmYtNGRiMzYzZDllYjJi"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "cosc24",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/M2U3ZGFiZmMtN2RkNy00NjY0LTk4ZWQtNGYxN2ZlYjdiNjZj"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "cosc25.01",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/YThkMTg0ODctZTkzYy00NGZjLWJkOTItZDI4Mzc5ZWFkM2Yy"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "cosc30",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/MTI2ZTRhYzYtYWE5OC00ZmVmLWFiMzctZWVmNGYyYTE5ZDk3"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "cosc31",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/YTU0YTJkNmEtMzg5OS00OTIxLWI0MTMtYzJjMzNkMTQ2MGQy"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "cosc50",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/YTQxZTA5OWItNGQ2NS00YmJlLWJmZjYtZmZmNDE1MzIxNzIw"
+        },
+        {
+          "color": "red",
+          "description": "",
+          "name": "cosc52",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/OTJhNjhlYjYtZWZlZC00M2RhLThlNGItNGI4ZTgzZjM4MzA0"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "cosc63.01",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/OTY0ODUzMTctZTQ0ZS00YjVkLTkyYzQtYjM2ZmRlYTgwMjI5"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "cosc70",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/ZTFhNjRkYzctMjE1Yi00ZTYyLTgzMmEtZTNhZTA1OGFiMDcw"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "cosc72",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/NWU5NjAzOTYtMjVhMC00NGZjLWJhMGUtNGE3MzYwN2VkMTZi"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "cosc74",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/Y2Y0NmVmMWEtOTY3NS00MDRkLWFjNDQtNGIyMmIwZmY4YTMw"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "cosc77",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/NTY0OTk1M2EtZWUyNC00N2NiLWEzZjctMzEzMzFhNDNjY2Mz"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "ling1",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/YTI0MzM4OTYtNDFjYS00YTU0LWExYWEtMDZhZmU0ZGY0MGEy"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "ling8",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/NDM3OGI2MTQtODQ2ZS00MWVlLTg5NjUtMWE5YTAzNmViZjM2"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "ling20",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/Y2U4ZDk0MmEtZmUzZS00MDJlLWFhYWYtNTY2NmNhYjJjYWU1"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "ling22",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/ZTc4NGI3MDctMThlMi00NzQ0LTgzNmMtNzM0ODllOWNmNGMw"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "ling35",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/MjhhM2ViYjktMDQzZi00YTYzLWI4ZTAtNmJjMjgyYjEzMWFk"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "ling48",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/NDZiMjcxN2UtZTYyOC00ZDZjLWIzZmEtYTU1MmJjMDBiMWI4"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "ling54",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/NmIxM2UwOGEtYTYxMi00ZTIwLWI5NzktYjMwNWJlZWI1ZmE2"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "socy1",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/ZDRlNTkzN2EtNGFjMi00MDI2LWFiYTUtNjAwZjI2N2I5NTA2"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "writ5",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/YjhlNDk1YzQtMWZiYy00YWMwLTkyOTMtYTU4NWZhYzAyZGJh"
+        },
+        {
+          "color": "brown",
+          "description": "",
+          "name": "spee20",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/OThhOWI0MmUtMGQzNy00YTllLTg3NDUtMzVhNmQ4NzdhNTlh"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "biol7.02",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/YThiZTQwYmQtYTc0NC00MzI1LThmNTctNGIxMmNjNWEzODc0"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "govt4",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/ZDY3M2E5N2QtMDVjZS00OWY2LTk5NzUtNDRkNzVjMDMwNDc1"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "wgss66.02",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/YzJmYjUzZjAtZjkzOC00ZWJmLWFiNDEtZTIxNTExY2Q5ODEw"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "wgss53.07",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/MDgxNzY2OGUtM2ZhYi00MjcyLThjMjItNWMwNzZmNWRjY2Y3"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "colt1",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/ZTcxN2QxMWEtZDAzOS00M2JkLWE4ZmEtNDU3YTI5ODYwNjdi"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "cosc78",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/ZDlkODk3M2QtNmRjYS00ZjdjLWJkOTgtYmM5YjdlNjBmYzcy"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "engs12",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/YmRjNWVhOWUtYTAwNy00YzhlLThhZTMtMjBkNmVjZWFjNjQ2"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "engs21",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/NDEyNWRkOWYtYmJlZS00N2IwLWIyZjUtZjY1NGExZDc1YjYy"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "engs22",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/ZjMwZGZiZjEtMmU1NC00MmY2LTkxYmEtNTNlNWRmNDhkYmI2"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "engs62",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/Njg4NTM2YzktY2Q4NS00ZmZiLWE2MjMtNWI4ZjUxNjYxYzIw"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "math22",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/Y2FmYTI0NDgtOGRkNS00NDFjLTg3NjAtNWUzMTJhZDY1ZjEy"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "math20",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/ZDc1MDJkNGUtNDIwNS00MWM4LWJmZjgtZDA4ZjdjMzhjZDBi"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "math40",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/NTllZmY5ZjktZDNkNy00OTQ3LThmNGYtMjIwOTE3YTk1YjI4"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "math50",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/Y2UyMDUxYWYtZGFlZi00NDY1LWIzOGQtYWRlMjA3ZDA5NWM4"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "math31",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/NWFlOTRkMjQtYTBlMC00MzBmLWEzNDQtNmE1MDE5NTU4NWI5"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "math23",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/ODgzMTg0MWQtYjU2Ny00YzAxLTk5OTEtMWVmMjYxYzQ4ZGE1"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "econ20",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/NjMyZjc0ZjEtYTBmZi00ZWIwLTgzNDctZDAwZDY0Mzk5MDhh"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "econ21",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/NjdiYjk0ZTctYWUxMS00MmRmLTk4ZDctNzQ2NjNmM2Y3MmZl"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "econ22",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/NjdlMWRhNjAtNGQ5OS00NDY2LWIzYWItZjdkNTM5YTY3NDNj"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "econ25",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/MWU1M2EyYmYtY2IwZi00Y2YxLTg1ZGItZDFhNTJhMzI0ZGJk"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "econ35",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/ZGRhMDJkNDAtOTBlOS00NjA1LWFmNGYtZmUxMmExMjMzNzhl"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "econ65",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/ODczZDhkZmUtNDBkMi00MDQ0LWJkZGItOTk2MzIxMWRiMmE3"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "econ77",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/NTBhMTNkOWYtNmJlNS00YTYwLWIwNDEtMzhkZWExMWUwNmQy"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "cosc25.02",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/ZTY3YzUwODctYmI5Ni00ODBjLTkxNzAtZDJmNmRlOTQyNWI0"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "cs60",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/ZDEyZmQ5ZmItNWRiZS00NTA2LWFjNzgtMTE4NTQ4NWMyODc2"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "cs16",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/OTI4NDQ5ZGMtNDFmOS00OGRlLTljMzYtMjg2NGM1OWQ1MmIw"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "cosc55",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/NmVmMzkyNjEtODY2YS00OGMxLTk5YjItOGRmNmM5OTUwOGYz"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "cosc94",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/NmZkN2RjMWUtNzQ1Zi00YTBhLWJlNDktZDYxYTgzMDc4ZTE4"
+        },
+        {
+          "color": "red",
+          "description": "",
+          "name": "cosc061",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/Y2VhN2EyNmItNTc3MC00OTZlLTlkZjItMTU3MzUyOTkzOGRj"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "cosc098",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/NWQwYTg4OTItNTExNS00OTM3LTkyMWItNTk2ZTYyMDE2MjQ4"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "cosc099",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/ZGNkM2M3OWItZjFiZS00NzI2LWEwYzUtMWQ5NzM4NTQ3MzRj"
+        },
+        {
+          "color": "red",
+          "description": "",
+          "name": "cosc081",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/ODFkZDkwMWUtNjVmNC00ODYzLTliNGEtNDU2MzZkYTdjNmNm"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "cosc076",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/dkRXZQ/YzlmOThjYzUtYmUzOS00Y2U3LWExMmItZDRiMzU1NjQ0ZTNk"
+        }
+      ],
+      "type": "multi_select"
+    },
+    "current company": {
+      "description": "",
+      "name": "current company",
+      "type": "rollup"
+    },
+    "current_role_string": {
+      "codeUrl": "formulaCode://8024ecc7-5316-4e74-b015-313ac30e3cd8/VWNRZA",
+      "description": "",
+      "name": "current_role_string",
+      "type": "formula"
+    },
+    "d-plan": {
+      "description": "",
+      "name": "d-plan",
+      "options": [
+        {
+          "color": "brown",
+          "description": "",
+          "name": "20S",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/JFMxbA/MjI3YzcwNmUtZDA0ZC00NmY2LThhMTktN2UzZTM5YmIyZmUx"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "20X",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/JFMxbA/ZWI1MjA0M2EtZjMwZi00Mzc0LWFjM2YtMmZjYzUwZDNkZTI4"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "21S",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/JFMxbA/MTczN2RmNTEtNGU5Yi00ZmNjLTgzMWMtMTNmMWM0YjczOTdj"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "21F",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/JFMxbA/MDU3ODgwZjctMTc1Yi00NjM2LTk2YjAtMDU3YzNlNDFjMGMy"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "22S",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/JFMxbA/YzI5ZTQxMjEtMGY1YS00ODIzLTk0MDItZmQ2ZjQ2YTBjYjI3"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "22W",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/JFMxbA/YjdjNmY0MTctNDc4Mi00N2MyLTkxZWQtYzVmZGU1YWU4NDgx"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "20F",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/JFMxbA/ZjkxOTcyYjAtMDBmMy00OTMyLWJmZjctMGY1MWY3NWE3NTM4"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "21W",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/JFMxbA/MzlmNTJmZjgtOWRlNy00Yjc5LTk5ZjMtZWQ5NzI2ODJmNjVk"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "21X",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/JFMxbA/NWRmMmNkYzMtYmU2ZS00YjkwLTgzOWMtMTIwM2EzMDI0YWI4"
+        },
+        {
+          "color": "red",
+          "description": "",
+          "name": "22F",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/JFMxbA/MDY4ZmRhZWMtYmQyNy00Mzc1LTk1MDQtZDc0OTlkODg4MjU5"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "23S",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/JFMxbA/YjhkNGQyODUtNDgxZC00MDFkLWI4MzktM2QxMjhkMGU5MmY0"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "23f",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/JFMxbA/MzU5ZWQ3ZDItODE0ZC00MTE0LWJmMDgtN2EzMzFjMmY5NWMw"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "23F",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/JFMxbA/NDAxMmU3MzYtMTA3OC00Mzg3LWE1MDgtMzE1ODZiNjU0Y2My"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "24W",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/JFMxbA/YTBjOWFiZTktMWNjNC00ZDhiLTk4MWQtNThlMWY4NTQ3ODEy"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "24S",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/JFMxbA/YzI5NWE5MWUtM2E4YS00NTI4LWEzNDEtZmYzOTUzYjY4MGVj"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "25W",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/JFMxbA/MzY4OWY4ZDgtN2Q4Yy00N2U0LWI3OTAtODJlZTJlY2Y5OGVh"
+        }
+      ],
+      "type": "multi_select"
+    },
+    "dali email": {
+      "description": "",
+      "name": "dali email",
+      "type": "email"
+    },
+    "dartmouth email": {
+      "description": "",
+      "name": "dartmouth email",
+      "type": "email"
+    },
+    "did": {
+      "description": "",
+      "name": "did",
+      "type": "text"
+    },
+    "github username": {
+      "description": "",
+      "name": "github username",
+      "type": "rollup"
+    },
+    "hired_role_string": {
+      "codeUrl": "formulaCode://8024ecc7-5316-4e74-b015-313ac30e3cd8/OlN7Og",
+      "description": "",
+      "name": "hired_role_string",
+      "type": "formula"
+    },
+    "internships": {
+      "description": "",
+      "name": "internships",
+      "type": "rollup"
+    },
+    "last edited time": {
+      "description": "",
+      "name": "last edited time",
+      "type": "last_edited_time"
+    },
+    "linkedin": {
+      "description": "",
+      "name": "linkedin",
+      "type": "rollup"
+    },
+    "major/minor": {
+      "description": "",
+      "name": "major/minor",
+      "type": "rollup"
+    },
+    "photo": {
+      "description": "",
+      "name": "photo",
+      "type": "file"
+    },
+    "profile": {
+      "description": "",
+      "name": "profile",
+      "type": "file"
+    },
+    "pronouns": {
+      "description": "",
+      "name": "pronouns",
+      "type": "rollup"
+    },
+    "started time": {
+      "description": "",
+      "name": "started time",
+      "type": "created_time"
+    },
+    "user": {
+      "description": "",
+      "name": "user",
+      "type": "person"
+    },
+    "website/portfolio": {
+      "description": "",
+      "name": "website/portfolio",
+      "type": "url"
+    },
+    "year": {
+      "description": "",
+      "name": "year",
+      "options": [
+        {
+          "color": "default",
+          "description": "",
+          "name": "staff",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/OTQ4ODRjMGUtMDI3NS00MWVkLThjMjQtYzE5ZDNiYzQyZWFl"
+        },
+        {
+          "color": "brown",
+          "description": "",
+          "name": "GR",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/YmU2MzhlN2YtODhiNS00Y2I3LTk3MjQtNDNiY2JmOGMzMzc0"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "11",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/NWIwNjc4MzQtMTY0NC00NzEzLWIzMzktOTE4NTM1ZTg2Mjkw"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "12",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/MWFiNTQzMGMtN2FjNC00NDE2LThhOGItNjkxMjA3ZjQxYzQ1"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "13",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/MjNmYzEyZDEtMzY2MS00YjI1LWE3OTktMDY0ZjFmZjk2M2M4"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "14",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/NDUwNDVmODMtODI5My00NDlhLWE5NGQtZGE1YTIzZDdiMjM4"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "15",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/OWFjYzQ3NDAtMDdjZC00YzkwLWI0MTMtOTcxZDljMDUyYjJh"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "16",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/MjExMjIyYTAtYWU5ZC00MmE5LTk5NzQtZjY4MzZlN2FmZjQy"
+        },
+        {
+          "color": "brown",
+          "description": "",
+          "name": "17",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/ODNlZmVhZDMtNDgwNC00MzJmLTk2MTctNjAyNDFhNTVmMDQx"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "18",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/ZTBiOTgxMjUtZDRmNC00NzI0LWE1ZTUtMWFjZDQxMGRmNGIy"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "19",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/MWU2YzAwZjAtZDY1ZC00NTcwLWI0ODMtMzhiMjc5MmQ0MGM0"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "20",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/YmU5MWM4MWEtYTI5MS00YTA4LWI2NGYtNTFmYmExMWFjOGI1"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "21",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/OTA5NzA1M2EtOTUxNy00NWMzLWJjMDMtOGMyMjQ4M2JiYWQy"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "22",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/ODg5MGZhNDctMjU4NS00NDliLWJiMDktNTE1ZjE3MzFlZGM0"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "23",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/MzEyNTY2MTUtZTBiZC00OWI2LTg5YTktYzMwMTE3NWUxM2Yx"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "24",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/MjQ2MGJiY2YtOGVmZC00ZWQyLTk4MzctZTAwODExYzlmZTJl"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "25",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/NDdmOTZhOWQtY2U4Mi00Nzg0LThjNTYtYTM4OGNjMTY0NTkw"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "26",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/MGUyNjcwZDctY2EzZS00Yjk1LWFiZmMtZTA0OWY1N2MzN2Jm"
+        },
+        {
+          "color": "red",
+          "description": "",
+          "name": "27",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/YjE4MDUwOTctY2Y3NS00YmQ1LWI2NDgtYjBmNmI1NWUwYWMw"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "28",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/R1g7Qg"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "TH'25",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/YWEyNThkMDMtOTBlYS00MWU3LWJhN2EtODBjYjljMDM4NmY0"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "5th year dual degree",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/MTIyZDQ4MTQtZTM2Mi00MDdmLWFmNDktNDQ3MDZjYTRiYTg2"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "2028",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/ZjkxMWViOTktZWJmYy00ZDBkLTlhOTYtZjVkMWI4ZjUzOTVm"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "G'22",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/MDZlMWY2ZjEtNDQxNy00YmVjLThjYmMtZWVkOGZjZmY3OGEw"
+        },
+        {
+          "color": "red",
+          "description": "",
+          "name": "G'15",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/NjVlMjQ1ZjAtODA4Zi00NDZmLWFlNjYtMGRmYTFlMWU3YzRl"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "G'24",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/MjVjOGI5OGEtOTg4MC00YmNlLWE5NzMtNzViYzRjMzY5MDQx"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "emeritus",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/YzI1ZTlmNzYtM2VhMi00NDk5LWJjM2EtZWNlMTBkOTM3MDEy"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "TH'26",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/MTRlZTc0NDgtNzZmNy00YzE1LTljNTgtYWQ4YmUzYzE0Yzlh"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "29",
+          "url": "collectionPropertyOption://8024ecc7-5316-4e74-b015-313ac30e3cd8/UV9HIg/NDI0N2JmYzItZDhhYy00NmQ4LWI0NmUtNTJhMWIyMjFiNTNi"
+        }
+      ],
+      "type": "multi_select"
+    },
+    "\ud83c\udfb4  Mentorship Cards Role": {
+      "dataSourceUrl": "collection://23132296-8d41-4f47-ab79-24965c4bf0d9",
+      "description": "",
+      "name": "\ud83c\udfb4  Mentorship Cards Role",
+      "propertyUrl": "collectionProperty://23132296-8d41-4f47-ab79-24965c4bf0d9/d3Q9cw",
+      "type": "relation"
+    },
+    "\ud83d\udc36 DALI Profile Updates": {
+      "dataSourceUrl": "collection://273fe958-d92f-813a-a6fd-000b8daca388",
+      "description": "",
+      "name": "\ud83d\udc36 DALI Profile Updates",
+      "propertyUrl": "collectionProperty://273fe958-d92f-813a-a6fd-000b8daca388/Zkg9SQ",
+      "type": "relation"
+    }
+  },
+  "url": "collection://8024ecc7-5316-4e74-b015-313ac30e3cd8",
+  "notion_page_id": "ace087ff-bc7f-4f6b-9f6d-36765391e327",
+  "collection_id": "8024ecc7-5316-4e74-b015-313ac30e3cd8"
+}

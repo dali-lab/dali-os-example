@@ -1,0 +1,178 @@
+{
+  "icon": "\ud83c\udfb4",
+  "name": " Mentorship Cards",
+  "schema": {
+    "(DO NOT EDIT/INTERNAL) Current Term": {
+      "description": "",
+      "name": "(DO NOT EDIT/INTERNAL) Current Term",
+      "type": "text"
+    },
+    "(DO NOT EDIT/INTERNAL) Mentor Str": {
+      "description": "",
+      "name": "(DO NOT EDIT/INTERNAL) Mentor Str",
+      "type": "text"
+    },
+    "(DO NOT EDIT/INTERNAL) Role": {
+      "codeUrl": "formulaCode://23132296-8d41-4f47-ab79-24965c4bf0d9/X0VyRQ",
+      "description": "",
+      "name": "(DO NOT EDIT/INTERNAL) Role",
+      "type": "formula"
+    },
+    "Assignment Card": {
+      "dataSourceUrl": "collection://1fdfe958-d92f-801a-ab4e-000b58abbad4",
+      "description": "",
+      "name": "Assignment Card",
+      "propertyUrl": "collectionProperty://1fdfe958-d92f-801a-ab4e-000b58abbad4/PkQ8bw",
+      "type": "relation"
+    },
+    "DALI Member Card": {
+      "codeUrl": "formulaCode://23132296-8d41-4f47-ab79-24965c4bf0d9/Q0pOag",
+      "description": "",
+      "name": "DALI Member Card",
+      "type": "formula"
+    },
+    "Did you meet": {
+      "codeUrl": "formulaCode://23132296-8d41-4f47-ab79-24965c4bf0d9/Sz9YXg",
+      "description": "",
+      "name": "Did you meet",
+      "type": "formula"
+    },
+    "Mentee Email": {
+      "codeUrl": "formulaCode://23132296-8d41-4f47-ab79-24965c4bf0d9/RFtwTQ",
+      "description": "",
+      "name": "Mentee Email",
+      "type": "formula"
+    },
+    "Mentee Notes": {
+      "description": "",
+      "name": "Mentee Notes",
+      "type": "title"
+    },
+    "Mentee Notes Records": {
+      "dataSourceUrl": "collection://1e1fe958-d92f-80e3-9abd-000be43b013f",
+      "description": "",
+      "name": "Mentee Notes Records",
+      "propertyUrl": "collectionProperty://1e1fe958-d92f-80e3-9abd-000be43b013f/fEk_bg",
+      "type": "relation"
+    },
+    "Mentor": {
+      "codeUrl": "formulaCode://23132296-8d41-4f47-ab79-24965c4bf0d9/d31WcA",
+      "description": "",
+      "name": "Mentor",
+      "type": "formula"
+    },
+    "Mentor Email": {
+      "codeUrl": "formulaCode://23132296-8d41-4f47-ab79-24965c4bf0d9/TVpEfA",
+      "description": "",
+      "name": "Mentor Email",
+      "type": "formula"
+    },
+    "Mentor User": {
+      "codeUrl": "formulaCode://23132296-8d41-4f47-ab79-24965c4bf0d9/QlNsaw",
+      "description": "",
+      "name": "Mentor User",
+      "type": "formula"
+    },
+    "Project": {
+      "description": "",
+      "name": "Project",
+      "type": "rollup"
+    },
+    "Role": {
+      "description": "",
+      "name": "Role",
+      "type": "rollup"
+    },
+    "Shadowed Meetings (PM)": {
+      "description": "",
+      "name": "Shadowed Meetings (PM)",
+      "options": [
+        {
+          "color": "red",
+          "name": "None"
+        },
+        {
+          "color": "yellow",
+          "name": "Partner Meeting"
+        },
+        {
+          "color": "green",
+          "name": "Team Meeting"
+        }
+      ],
+      "type": "multi_select"
+    },
+    "Term": {
+      "description": "",
+      "name": "Term",
+      "options": [
+        {
+          "color": "blue",
+          "name": "23W"
+        },
+        {
+          "color": "yellow",
+          "name": "22F"
+        },
+        {
+          "color": "orange",
+          "name": "23S"
+        },
+        {
+          "color": "brown",
+          "name": "23X"
+        },
+        {
+          "color": "pink",
+          "name": "23F"
+        },
+        {
+          "color": "green",
+          "name": "24W"
+        },
+        {
+          "color": "purple",
+          "name": "25S"
+        },
+        {
+          "color": "default",
+          "name": "25X"
+        },
+        {
+          "color": "red",
+          "name": "25F"
+        },
+        {
+          "color": "gray",
+          "name": "26W"
+        },
+        {
+          "color": "brown",
+          "name": "26S"
+        },
+        {
+          "color": "yellow",
+          "name": "26X"
+        },
+        {
+          "color": "orange",
+          "name": "26F"
+        },
+        {
+          "color": "yellow",
+          "name": "27W"
+        }
+      ],
+      "type": "multi_select"
+    },
+    "Vibes": {
+      "codeUrl": "formulaCode://23132296-8d41-4f47-ab79-24965c4bf0d9/Y01abg",
+      "description": "",
+      "name": "Vibes",
+      "type": "formula"
+    }
+  },
+  "url": "collection://23132296-8d41-4f47-ab79-24965c4bf0d9",
+  "notion_page_id": "bce65dec-1817-4e4e-838d-88e70e95008c",
+  "collection_id": "23132296-8d41-4f47-ab79-24965c4bf0d9"
+}

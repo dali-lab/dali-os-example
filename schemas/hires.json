@@ -1,0 +1,132 @@
+{
+  "icon": "\ud83d\udd13",
+  "name": "Hires",
+  "schema": {
+    "(INTERNAL/DO NOT EDIT) Next Term": {
+      "description": "",
+      "name": "(INTERNAL/DO NOT EDIT) Next Term",
+      "type": "text"
+    },
+    "Created At": {
+      "description": "",
+      "name": "Created At",
+      "type": "created_time"
+    },
+    "Created By": {
+      "description": "",
+      "name": "Created By",
+      "type": "created_by"
+    },
+    "D Plan": {
+      "codeUrl": "formulaCode://28ffe958-d92f-804b-8859-000ba1b21a20/bEtGWw",
+      "description": "",
+      "name": "D Plan",
+      "type": "formula"
+    },
+    "DALI Members": {
+      "dataSourceUrl": "collection://8024ecc7-5316-4e74-b015-313ac30e3cd8",
+      "description": "",
+      "limit": 1,
+      "name": "DALI Members",
+      "propertyUrl": "collectionProperty://8024ecc7-5316-4e74-b015-313ac30e3cd8/YUc7cw",
+      "type": "relation"
+    },
+    "Did Reapp for next term?": {
+      "codeUrl": "formulaCode://28ffe958-d92f-804b-8859-000ba1b21a20/Y1thdw",
+      "description": "",
+      "name": "Did Reapp for next term?",
+      "type": "formula"
+    },
+    "Domain": {
+      "dataSourceUrl": "collection://28ffe958-d92f-80b7-8cfd-000b60ae8bff",
+      "description": "",
+      "limit": 1,
+      "name": "Domain",
+      "type": "relation"
+    },
+    "Domain ": {
+      "codeUrl": "formulaCode://28ffe958-d92f-804b-8859-000ba1b21a20/P2dmfA",
+      "description": "",
+      "name": "Domain ",
+      "type": "formula"
+    },
+    "Eligible Roles": {
+      "codeUrl": "formulaCode://28ffe958-d92f-804b-8859-000ba1b21a20/ZUtrWw",
+      "description": "",
+      "name": "Eligible Roles",
+      "type": "formula"
+    },
+    "Last Edited ": {
+      "description": "",
+      "name": "Last Edited ",
+      "type": "last_edited_time"
+    },
+    "Last Edited By": {
+      "description": "",
+      "name": "Last Edited By",
+      "type": "last_edited_by"
+    },
+    "Level": {
+      "description": "",
+      "name": "Level",
+      "options": [
+        {
+          "color": "pink",
+          "name": "P1"
+        },
+        {
+          "color": "purple",
+          "name": "P2"
+        },
+        {
+          "color": "yellow",
+          "name": "P3"
+        },
+        {
+          "color": "red",
+          "name": "C"
+        },
+        {
+          "color": "blue",
+          "name": "INTERN"
+        },
+        {
+          "color": "default",
+          "name": "I"
+        }
+      ],
+      "type": "select"
+    },
+    "Name": {
+      "description": "",
+      "name": "Name",
+      "type": "title"
+    },
+    "Notion user": {
+      "description": "",
+      "name": "Notion user",
+      "type": "rollup"
+    },
+    "Reapps": {
+      "dataSourceUrl": "collection://299fe958-d92f-80cb-ba98-000bf2631fa8",
+      "description": "",
+      "name": "Reapps",
+      "propertyUrl": "collectionProperty://299fe958-d92f-80cb-ba98-000bf2631fa8/dE95XQ",
+      "type": "relation"
+    },
+    "Run Automation": {
+      "description": "",
+      "name": "Run Automation",
+      "type": "checkbox"
+    },
+    "_raw_dplan": {
+      "codeUrl": "formulaCode://28ffe958-d92f-804b-8859-000ba1b21a20/YUtNYA",
+      "description": "",
+      "name": "_raw_dplan",
+      "type": "formula"
+    }
+  },
+  "url": "collection://28ffe958-d92f-804b-8859-000ba1b21a20",
+  "notion_page_id": "28ffe958-d92f-80d9-b48c-f57acf3add87",
+  "collection_id": "28ffe958-d92f-804b-8859-000ba1b21a20"
+}

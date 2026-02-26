@@ -1,0 +1,223 @@
+{
+  "icon": "\u2705",
+  "name": "Project Assignments & Staffing DB",
+  "schema": {
+    "DALI Email": {
+      "description": "",
+      "name": "DALI Email",
+      "type": "rollup"
+    },
+    "Has Relevant Hire": {
+      "codeUrl": "formulaCode://1fdfe958-d92f-801a-ab4e-000b58abbad4/PEh8dw",
+      "description": "",
+      "name": "Has Relevant Hire",
+      "type": "formula"
+    },
+    "Is Mentor?": {
+      "codeUrl": "formulaCode://1fdfe958-d92f-801a-ab4e-000b58abbad4/PWBZcw",
+      "description": "",
+      "name": "Is Mentor?",
+      "type": "formula"
+    },
+    "Job ID": {
+      "codeUrl": "formulaCode://1fdfe958-d92f-801a-ab4e-000b58abbad4/YnFSaQ",
+      "description": "",
+      "name": "Job ID",
+      "type": "formula"
+    },
+    "Level": {
+      "codeUrl": "formulaCode://1fdfe958-d92f-801a-ab4e-000b58abbad4/WUR3Pw",
+      "description": "",
+      "name": "Level",
+      "type": "formula"
+    },
+    "Member Record": {
+      "dataSourceUrl": "collection://8024ecc7-5316-4e74-b015-313ac30e3cd8",
+      "description": "",
+      "limit": 1,
+      "name": "Member Record",
+      "propertyUrl": "collectionProperty://8024ecc7-5316-4e74-b015-313ac30e3cd8/Ukg9VQ",
+      "type": "relation"
+    },
+    "Mentee Records": {
+      "codeUrl": "formulaCode://1fdfe958-d92f-801a-ab4e-000b58abbad4/WD9xOw",
+      "description": "",
+      "name": "Mentee Records",
+      "type": "formula"
+    },
+    "Mentee(s)": {
+      "dataSourceUrl": "collection://1fdfe958-d92f-801a-ab4e-000b58abbad4",
+      "description": "",
+      "name": "Mentee(s)",
+      "propertyUrl": "collectionProperty://1fdfe958-d92f-801a-ab4e-000b58abbad4/X1lVYw",
+      "type": "relation"
+    },
+    "Mentor Is Internal": {
+      "codeUrl": "formulaCode://1fdfe958-d92f-801a-ab4e-000b58abbad4/anBoPQ",
+      "description": "",
+      "name": "Mentor Is Internal",
+      "type": "formula"
+    },
+    "Mentor Name": {
+      "codeUrl": "formulaCode://1fdfe958-d92f-801a-ab4e-000b58abbad4/aVFjOg",
+      "description": "",
+      "name": "Mentor Name",
+      "type": "formula"
+    },
+    "Mentor Records": {
+      "codeUrl": "formulaCode://1fdfe958-d92f-801a-ab4e-000b58abbad4/dURvTQ",
+      "description": "",
+      "name": "Mentor Records",
+      "type": "formula"
+    },
+    "Mentor Term Matches": {
+      "codeUrl": "formulaCode://1fdfe958-d92f-801a-ab4e-000b58abbad4/eUx-dw",
+      "description": "",
+      "name": "Mentor Term Matches",
+      "type": "formula"
+    },
+    "Mentor(s)": {
+      "dataSourceUrl": "collection://1fdfe958-d92f-801a-ab4e-000b58abbad4",
+      "description": "",
+      "name": "Mentor(s)",
+      "propertyUrl": "collectionProperty://1fdfe958-d92f-801a-ab4e-000b58abbad4/SkJHQg",
+      "type": "relation"
+    },
+    "Name": {
+      "description": "",
+      "name": "Name",
+      "type": "title"
+    },
+    "Notion User": {
+      "description": "",
+      "name": "Notion User",
+      "type": "rollup"
+    },
+    "Project": {
+      "dataSourceUrl": "collection://127dae56-e7f7-4ef5-81ee-420ea3a837ad",
+      "description": "",
+      "limit": 1,
+      "name": "Project",
+      "propertyUrl": "collectionProperty://127dae56-e7f7-4ef5-81ee-420ea3a837ad/a0xeaA",
+      "type": "relation"
+    },
+    "Project Name": {
+      "codeUrl": "formulaCode://1fdfe958-d92f-801a-ab4e-000b58abbad4/b207aA",
+      "description": "",
+      "name": "Project Name",
+      "type": "formula"
+    },
+    "Relevant hire": {
+      "codeUrl": "formulaCode://1fdfe958-d92f-801a-ab4e-000b58abbad4/Rlt2bw",
+      "description": "",
+      "name": "Relevant hire",
+      "type": "formula"
+    },
+    "Role": {
+      "dataSourceUrl": "collection://1fdfe958-d92f-80ad-b3cc-000b342ef93d",
+      "description": "",
+      "limit": 1,
+      "name": "Role",
+      "type": "relation"
+    },
+    "Student First Name": {
+      "codeUrl": "formulaCode://1fdfe958-d92f-801a-ab4e-000b58abbad4/anp6cw",
+      "description": "",
+      "name": "Student First Name",
+      "type": "formula"
+    },
+    "Student Last Name": {
+      "codeUrl": "formulaCode://1fdfe958-d92f-801a-ab4e-000b58abbad4/Yj5Zbw",
+      "description": "",
+      "name": "Student Last Name",
+      "type": "formula"
+    },
+    "Student NetID": {
+      "description": "",
+      "name": "Student NetID",
+      "type": "rollup"
+    },
+    "Term": {
+      "description": "",
+      "name": "Term",
+      "options": [
+        {
+          "color": "brown",
+          "name": "25S"
+        },
+        {
+          "color": "orange",
+          "name": "25F"
+        },
+        {
+          "color": "pink",
+          "name": "24W"
+        },
+        {
+          "color": "purple",
+          "name": "25W"
+        },
+        {
+          "color": "blue",
+          "name": "26W"
+        }
+      ],
+      "type": "select"
+    },
+    "Wage": {
+      "codeUrl": "formulaCode://1fdfe958-d92f-801a-ab4e-000b58abbad4/ZHFndg",
+      "description": "",
+      "name": "Wage",
+      "type": "formula"
+    },
+    "Week 5 check-in": {
+      "description": "",
+      "name": "Week 5 check-in",
+      "type": "checkbox"
+    },
+    "_Mentor::Email": {
+      "codeUrl": "formulaCode://1fdfe958-d92f-801a-ab4e-000b58abbad4/ZmhhdQ",
+      "description": "",
+      "name": "_Mentor::Email",
+      "type": "formula"
+    },
+    "_User::email": {
+      "codeUrl": "formulaCode://1fdfe958-d92f-801a-ab4e-000b58abbad4/ZGNqZA",
+      "description": "",
+      "name": "_User::email",
+      "type": "formula"
+    },
+    "_cleanName": {
+      "codeUrl": "formulaCode://1fdfe958-d92f-801a-ab4e-000b58abbad4/dEhEag",
+      "description": "",
+      "name": "_cleanName",
+      "type": "formula"
+    },
+    "_role_string": {
+      "codeUrl": "formulaCode://1fdfe958-d92f-801a-ab4e-000b58abbad4/UXBoaw",
+      "description": "",
+      "name": "_role_string",
+      "type": "formula"
+    },
+    "chartstring": {
+      "description": "",
+      "name": "chartstring",
+      "type": "rollup"
+    },
+    "chartstring type": {
+      "description": "",
+      "name": "chartstring type",
+      "type": "rollup"
+    },
+    "\ud83c\udfb4  Mentorship Cards": {
+      "dataSourceUrl": "collection://23132296-8d41-4f47-ab79-24965c4bf0d9",
+      "description": "",
+      "name": "\ud83c\udfb4  Mentorship Cards",
+      "propertyUrl": "collectionProperty://23132296-8d41-4f47-ab79-24965c4bf0d9/RUhVTA",
+      "type": "relation"
+    }
+  },
+  "url": "collection://1fdfe958-d92f-801a-ab4e-000b58abbad4",
+  "notion_page_id": "1fdfe958-d92f-8052-b512-e010806b1a99",
+  "collection_id": "1fdfe958-d92f-801a-ab4e-000b58abbad4"
+}

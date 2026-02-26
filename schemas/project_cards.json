@@ -1,0 +1,1317 @@
+{
+  "icon": "\ud83e\udd17",
+  "name": "Project Cards",
+  "schema": {
+    "(INTERNAL/DO NOT EDIT) Current Term": {
+      "description": "",
+      "name": "(INTERNAL/DO NOT EDIT) Current Term",
+      "type": "text"
+    },
+    "(Old) All Team": {
+      "dataSourceUrl": "collection://8024ecc7-5316-4e74-b015-313ac30e3cd8",
+      "description": "",
+      "name": "(Old) All Team",
+      "propertyUrl": "collectionProperty://8024ecc7-5316-4e74-b015-313ac30e3cd8/bihxSA",
+      "type": "relation"
+    },
+    "(Old) Current Team": {
+      "dataSourceUrl": "collection://8024ecc7-5316-4e74-b015-313ac30e3cd8",
+      "description": "",
+      "name": "(Old) Current Team",
+      "propertyUrl": "collectionProperty://8024ecc7-5316-4e74-b015-313ac30e3cd8/dF5Teg",
+      "type": "relation"
+    },
+    "(Pre 24W) Past Team": {
+      "dataSourceUrl": "collection://fcc94949-c0ee-47de-9e38-d8a48d32d083",
+      "description": "",
+      "name": "(Pre 24W) Past Team",
+      "propertyUrl": "collectionProperty://fcc94949-c0ee-47de-9e38-d8a48d32d083/bihxSA",
+      "type": "relation"
+    },
+    "Accepting Bids": {
+      "dataSourceUrl": "collection://1fdfe958-d92f-80ad-b3cc-000b342ef93d",
+      "description": "",
+      "name": "Accepting Bids",
+      "type": "relation"
+    },
+    "Announce Team": {
+      "description": "",
+      "name": "Announce Team",
+      "type": "button"
+    },
+    "Announcement Message": {
+      "codeUrl": "formulaCode://127dae56-e7f7-4ef5-81ee-420ea3a837ad/OjxZSw",
+      "description": "",
+      "name": "Announcement Message",
+      "type": "formula"
+    },
+    "Assigned Members": {
+      "dataSourceUrl": "collection://1fdfe958-d92f-801a-ab4e-000b58abbad4",
+      "description": "",
+      "name": "Assigned Members",
+      "propertyUrl": "collectionProperty://1fdfe958-d92f-801a-ab4e-000b58abbad4/Q1h-ag",
+      "type": "relation"
+    },
+    "Backend Repo": {
+      "description": "",
+      "name": "Backend Repo",
+      "type": "rollup"
+    },
+    "Can I delete \ud83d\udcdd Statement of Work": {
+      "dataSourceUrl": "collection://84fa19ea-44d2-47aa-abd7-af1b997be388",
+      "description": "",
+      "name": "Can I delete \ud83d\udcdd Statement of Work",
+      "type": "relation"
+    },
+    "Current PM": {
+      "codeUrl": "formulaCode://127dae56-e7f7-4ef5-81ee-420ea3a837ad/R0xnXw",
+      "description": "",
+      "name": "Current PM",
+      "type": "formula"
+    },
+    "Current Team": {
+      "codeUrl": "formulaCode://127dae56-e7f7-4ef5-81ee-420ea3a837ad/QD5JPA",
+      "description": "",
+      "name": "Current Team",
+      "type": "formula"
+    },
+    "Current Team (Notion Users)": {
+      "codeUrl": "formulaCode://127dae56-e7f7-4ef5-81ee-420ea3a837ad/RmZfVA",
+      "description": "",
+      "name": "Current Team (Notion Users)",
+      "type": "formula"
+    },
+    "Current Team (Rollup)": {
+      "description": "",
+      "name": "Current Team (Rollup)",
+      "type": "rollup"
+    },
+    "DEPRECATED accepting bids": {
+      "description": "",
+      "name": "DEPRECATED accepting bids",
+      "options": [
+        {
+          "color": "brown",
+          "description": "",
+          "name": "PMs",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/e2tuQA/OTFhMmIzYWMtMGEwYi00ZTJjLWFmZTEtZTg3Y2QzOWJiZjY4"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "UI/UX",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/e2tuQA/YjkyODkwOTEtYTQ2Zi00MGY0LWI2ZDctOGFlMTM4Yzk0N2U1"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "Graphics",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/e2tuQA/OTY2MzRkMTUtYWRiYS00YzgyLWExZjYtODhmMGY4MWNhODg0"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "3D Modelers",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/e2tuQA/N2U5ZmRlYzYtM2I3MC00NzUzLWE0ODAtZjJiMzdhZWRkM2Jj"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "Animators",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/e2tuQA/YTc3YzNkMzctNTBmMC00MmU3LTkwZGEtZGQ5NDQzOTVlNWM3"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "FullStack",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/e2tuQA/NDNkZWJjMzMtMDQ4MC00YzIxLWIyZGEtZDliNTJlMmUwNDA0"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "VR Dev",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/e2tuQA/bWBsUw"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "Data",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/e2tuQA/ODFmNDRhZTktYTkyOC00NmQ5LTg1NmYtYzY0MmE3MzY1ZjY2"
+        },
+        {
+          "color": "red",
+          "description": "",
+          "name": "(filled)",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/e2tuQA/MWVhY2RlY2EtMWE3NS00OTFmLTg3ZDMtYTVhNWEwODlmM2Zh"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "Media",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/e2tuQA/NTkwODU5ZTMtZWIwMS00MTczLThhZWMtMjRiOWNiYmI2ZjJj"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "Engineering",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/e2tuQA/ZDU0ZGUyMGQtODg2YS00YzAxLTg2OTItZTIwZTVkZGVjNzBm"
+        }
+      ],
+      "type": "multi_select"
+    },
+    "Data": {
+      "description": "",
+      "name": "Data",
+      "type": "url"
+    },
+    "Deployment link": {
+      "description": "",
+      "name": "Deployment link",
+      "type": "url"
+    },
+    "Deployment links": {
+      "dataSourceUrl": "collection://2fffe958-d92f-80b2-aa29-000b95d6944e",
+      "description": "",
+      "name": "Deployment links",
+      "propertyUrl": "collectionProperty://2fffe958-d92f-80b2-aa29-000b95d6944e/OmNfTA",
+      "type": "relation"
+    },
+    "Dev Fullstack": {
+      "description": "",
+      "name": "Dev Fullstack",
+      "type": "url"
+    },
+    "Ext Documentation": {
+      "description": "",
+      "name": "Ext Documentation",
+      "type": "rollup"
+    },
+    "Feedback": {
+      "dataSourceUrl": "collection://aecad01c-8630-47f7-9033-784cd63d01dc",
+      "description": "",
+      "name": "Feedback",
+      "propertyUrl": "collectionProperty://aecad01c-8630-47f7-9033-784cd63d01dc/cGU-cw",
+      "type": "relation"
+    },
+    "Figma": {
+      "description": "",
+      "name": "Figma",
+      "type": "rollup"
+    },
+    "Figma 1": {
+      "description": "",
+      "name": "Figma 1",
+      "type": "url"
+    },
+    "Frontend Repo-Mobile": {
+      "description": "",
+      "name": "Frontend Repo-Mobile",
+      "type": "rollup"
+    },
+    "Frontend Repo-Web": {
+      "description": "",
+      "name": "Frontend Repo-Web",
+      "type": "rollup"
+    },
+    "HMW": {
+      "description": "",
+      "name": "HMW",
+      "type": "text"
+    },
+    "Handoff Tracker": {
+      "dataSourceUrl": "collection://65b62cf9-8b88-40d4-abbc-57205524d73f",
+      "description": "",
+      "limit": 1,
+      "name": "Handoff Tracker",
+      "propertyUrl": "collectionProperty://65b62cf9-8b88-40d4-abbc-57205524d73f/WVlyUA",
+      "type": "relation"
+    },
+    "Lab Status": {
+      "description": "",
+      "groups": {
+        "complete": [
+          {
+            "color": "green",
+            "description": "",
+            "name": "Graduated",
+            "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/Vmpbew/QVZ1SA"
+          },
+          {
+            "color": "green",
+            "description": "",
+            "name": "Limbo",
+            "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/Vmpbew/MGNmZjViMWItMTcxMy00MzdkLTlkZTAtMmQ0MjRjYmRmMmMx"
+          }
+        ],
+        "current": [],
+        "future": [],
+        "in_progress": [
+          {
+            "color": "blue",
+            "description": "",
+            "name": "Continuing",
+            "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/Vmpbew/NzM4MDQ1OTUtYmQxMi00ZDNlLTgyMjMtN2Q1NmEzZDM1NjMy"
+          }
+        ],
+        "to_do": [
+          {
+            "description": "",
+            "name": "Shipping",
+            "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/Vmpbew/OTE2MjU5N2QtY2JjMi00OWU3LTljODYtNTljZTMzMTVmMDhj"
+          }
+        ]
+      },
+      "name": "Lab Status",
+      "type": "status"
+    },
+    "Name": {
+      "description": "",
+      "name": "Name",
+      "type": "title"
+    },
+    "Partner Hubs": {
+      "dataSourceUrl": "collection://f8c2b56c-eba2-4e89-875d-fcf869680bc3",
+      "description": "",
+      "name": "Partner Hubs",
+      "propertyUrl": "collectionProperty://f8c2b56c-eba2-4e89-875d-fcf869680bc3/U0hrag",
+      "type": "relation"
+    },
+    "Project Hub": {
+      "dataSourceUrl": "collection://c700e591-d259-4a6f-ba75-0475201a9ce1",
+      "description": "",
+      "name": "Project Hub",
+      "propertyUrl": "collectionProperty://c700e591-d259-4a6f-ba75-0475201a9ce1/PlR9Vg",
+      "type": "relation"
+    },
+    "Slack Channel": {
+      "description": "",
+      "name": "Slack Channel",
+      "type": "text"
+    },
+    "Status Maybe DELETE?": {
+      "description": "",
+      "groups": {
+        "complete": [
+          {
+            "color": "green",
+            "description": "",
+            "name": "Done",
+            "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/aG49VQ/ZjBhMGUwMzktYjk4OS00ODE5LTg0ZjgtZTE2NmJlZmE4MjU2"
+          }
+        ],
+        "current": [],
+        "future": [],
+        "in_progress": [
+          {
+            "color": "blue",
+            "description": "",
+            "name": "In progress",
+            "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/aG49VQ/MDRmNTZjNmYtOGI1Yi00MzdkLTkxMmItYTcwNmViY2RmMjE1"
+          }
+        ],
+        "to_do": [
+          {
+            "description": "",
+            "name": "Not started",
+            "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/aG49VQ/ODc4MjAyMzQtZGJmZS00NWE1LWIxOGYtYzM1YmM2MWYyNTM5"
+          }
+        ]
+      },
+      "name": "Status Maybe DELETE?",
+      "type": "status"
+    },
+    "Summary Report (@Notion PLS)": {
+      "description": "",
+      "name": "Summary Report (@Notion PLS)",
+      "type": "url"
+    },
+    "View Product (Render)": {
+      "description": "",
+      "name": "View Product (Render)",
+      "type": "rollup"
+    },
+    "_current_team_emails": {
+      "codeUrl": "formulaCode://127dae56-e7f7-4ef5-81ee-420ea3a837ad/PnJTdg",
+      "description": "",
+      "name": "_current_team_emails",
+      "type": "formula"
+    },
+    "ambiguity": {
+      "description": "",
+      "name": "ambiguity",
+      "options": [
+        {
+          "color": "default",
+          "description": "",
+          "name": "low ambiguity",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/TV99Vg/YWM2MGE5Y2QtZThkYS00ZmEwLTg3NGMtY2FmNzEyOGE5MTI3"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "medium ambiguity",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/TV99Vg/Mjc0OWZiNWYtZWM3YS00YjEyLWFjOTAtMTRmNzk4MjRkYmI1"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "high ambiguity",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/TV99Vg/ZmI2NTllMzItYzIxYi00NmU5LWE4OWMtMTUxYzE3NTgyM2U3"
+        }
+      ],
+      "type": "select"
+    },
+    "chartsting type": {
+      "description": "",
+      "name": "chartsting type",
+      "options": [
+        {
+          "color": "pink",
+          "description": "",
+          "name": "Not started",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/dl5xUA/MmU5YzRkZTktNDVhMS00OWQzLWFkMmMtNDVmMDc4ODI1ZjA2"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "In progress",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/dl5xUA/MGQ0MTg1NTgtNWJlNi00Y2I3LTk5M2YtMGYwNThmYjQzZDlm"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "Done",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/dl5xUA/ODg3MWJkZDAtYjhhYi00YzFlLTkyOWMtYWU3ZDdhYjE1NzU1"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "PATEO",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/dl5xUA/MGMwNDkyMjMtNGUzMS00MTAyLWJhNTgtYzRhMDgwNzYyODA3"
+        },
+        {
+          "color": "red",
+          "description": "",
+          "name": "GL",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/dl5xUA/NTRkNDg4OWYtMWY2Mi00ZDk5LWFjNDgtNDEzZDc4MWMzZjli"
+        }
+      ],
+      "type": "select"
+    },
+    "chartstring": {
+      "description": "",
+      "name": "chartstring",
+      "type": "text"
+    },
+    "design medium": {
+      "description": "",
+      "name": "design medium",
+      "options": [
+        {
+          "color": "green",
+          "description": "",
+          "name": "mobile ui/ux",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/NGRlMDA0NGMtMDEyNy00ZDFlLThlOGMtMjM5OGI3ZGZhOGU2"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "web ui/ux",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/ZDgxMDEyNzEtNmFlMS00NzJiLTk3ZDMtODFlYWUwM2U1Yjcw"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "3d",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/M2MwNWVkNzYtMDdhYy00MzIyLTgwYjAtNDZiNDMzN2U3ZWQx"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "website template",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/Njk2NjA0ZTctOWMwZC00ZjMwLTlkYzAtZmE5ZTUyYWQ3ZTFm"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "user research",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/ZGU0MmQyNGUtMmU1Yi00MjUxLTkxMmItZDJiOGFlOWZmZmRk"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "voice interaction",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/MzUxMDMxYWMtODcyNy00NmNjLThmY2ItZDBiYjQzYmEzNDY0"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "illustration & vector art",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/YzQ3ODQxMDctZjQ2OS00NGQ5LWI1OGMtZDBlNjBjYmNkYzQx"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "video",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/M2M2MjM3N2ItZjFmYS00ODFiLWIyOWQtYmUzYTljMjkyZmE5"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "animation",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/ZjlmZWRhMDQtNDdlOC00MjA0LWE5MzktMDlmNDhjMTUyMmM3"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "data visualization",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/ZWQyZWIyMDUtM2ViNy00Njg1LWEwN2UtMjdhMWVkODg2NzU3"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "physical",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/NDhjNDc4MzgtOGQ0Zi00N2QxLTgzNzktNTIxY2Q2NmYzZWI1"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "problem definition",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/N2QzZDcwODQtNGQ1MC00OTAwLWE2OWUtZjA5YTMxZGY3ZDIx"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "maya",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/OGU2NmE0OGEtNjU3Mi00Njg0LWExZTYtOGI0NTY4MTg2N2I2"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "user testing",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/MGQ0MzU3OTktMzExNi00Mjc3LWJmMDMtZmU4NjgzNTBmNTg3"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "marketing",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/NzQ3ODU1MGUtYmJhMi00ZThiLWJiNDUtODY0ODhhZDE5ZTBm"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "quality assurance",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/OTQzYjU0NjctOTA1YS00ZjUyLTg4ZWQtNzk2OTZmN2ZiNGNh"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "prototyping",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/ODc0NjMxYjItMTc1OS00NzE1LThkOTYtZmUxNTBmNmVjYzg3"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "ux research",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/Zjg0MTlmNWEtZjQzMS00OGZjLTkxNDQtOTViMDU4ZDEwZTJk"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "AR",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/NDViNjIzOWItZmMzNS00ZDAxLWFhMzYtODQyNDIwNmZlNjc2"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "design guidance",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/MTBmMWQ3YTgtZmQ5Ny00OTk5LThmZjktNTA3NDJhN2RlYjdi"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "VR",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/Mjg5YzcxMmYtYmI5Zi00ZGQ4LWE3OWUtZmZjYWFmNjA0ZTU3"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "touchscreen",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/NTBhOWRkZGYtMzNhZS00YzgzLTk5ZTUtYWE5MTMwZDY0Yjdj"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "game",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/ZjYwYzVhYTQtMmFlOS00MWZhLTkyZmYtMGU1ZDI4MGNmNWRl"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "2d-game",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/W3tTVg/NTVhNmEwNTctZTc3OC00NmRkLTg0MTItNjA5MTYzNjQxZWFm"
+        }
+      ],
+      "type": "multi_select"
+    },
+    "roadmap": {
+      "description": "",
+      "name": "roadmap",
+      "options": [
+        {
+          "description": "",
+          "name": "term 1 of 1",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/XF1DQw/YlInaA"
+        },
+        {
+          "description": "",
+          "name": "term 1 of 2",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/XF1DQw/KEgiJA"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "term 1 of 3",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/XF1DQw/MTM2ODUwNjItZDdkYy00ZmJiLWFkM2EtZTFiYThmNzc4ODQ1"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "term 1 of 4",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/XF1DQw/ODdhMGI4MDYtMTlhZC00ZWEzLTgwNmMtYjgyNzM0OGRjMmMx"
+        },
+        {
+          "description": "",
+          "name": "term 2 of 3",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/XF1DQw/VWhaIQ"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "term 2 of 4",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/XF1DQw/OGFlZDQzODUtYmUxZS00ZjZiLTgxYTMtMTQxYzU0ZTM4MzYy"
+        },
+        {
+          "description": "",
+          "name": "term 2 of 2",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/XF1DQw/fjhWRw"
+        },
+        {
+          "description": "",
+          "name": "term 3 of 3",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/XF1DQw/aSdqOw"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "term 3 of 4",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/XF1DQw/ZWViMDY1ZDQtMmI1ZS00ZGEwLTg3NjktOTE2OTc5MDNjNjQ2"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "term 4 of 4",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/XF1DQw/N2ExNWU3ODktYzc1OS00Y2UwLWIyNmItMWQ2OTU0ODk3YmEy"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "term 5 of 5",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/XF1DQw/ZmNjZmU4M2MtOTQ2Ni00Y2IzLTgxMTMtMzFhMWNlZmMzM2M1"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "term 6 of 6",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/XF1DQw/ODQxODM5YzAtNTkyMC00ZTk1LWI0Y2MtMzFmMjIzOTNlM2E0"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "maintenance",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/XF1DQw/ZTE3YWY4NjUtNTAyZS00Y2I1LTg4MDYtMzZhYWFmNmRhZjI0"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "ongoing",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/XF1DQw/MDY4YWRhMjEtNTE1ZC00NjA3LTgyZGItZDkwZDQyNjlkZjY4"
+        },
+        {
+          "description": "",
+          "name": "completed",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/XF1DQw/JHFubw"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "term 7 of 7",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/XF1DQw/NmI1YmY4ZmMtMzFjZC00Y2YzLTliYmEtZGU1YTcxOTU3MDI3"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "term 9 of 9",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/XF1DQw/MzA4ZGQ4NmUtMGJiOC00YjVjLTgzZmItMDViYTlmZTAzNGVi"
+        }
+      ],
+      "type": "select"
+    },
+    "tech stack": {
+      "description": "",
+      "name": "tech stack",
+      "options": [
+        {
+          "color": "purple",
+          "description": "",
+          "name": "react-native mobile",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/SyttWA"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "alexa",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/bVIsew"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "voice processing",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/QEslaA"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "node/express",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/VGkhOg"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "javascript",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/OTZlODdjNWMtN2RjZC00MWQ4LTk2NjEtNjA1MmY0YjdjYzQ0"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "swift",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/OGZjZGU2YTAtNTg0Zi00NGUyLTgyMmQtYTk3MzA5ODZlZTI4"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "android",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/MDg3OGYzODktY2JjYy00ZTE0LWFiZjMtNWVlOTM4N2RkYjg2"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "mongodb",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/ZTc0NGEyMDEtMmMyNS00MDhmLWIzZGUtNmNkYzA3ZTI5NDdm"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "unity3d",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/OGJiMmVkM2UtYjE5Yy00OWM0LWFhNzktYmI0ZTgxYmUyMGI4"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "Heroku",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/NzhkNTI2MmYtODg0OC00OTA4LWE5MmQtZmQxODU5ZjlkZTJl"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "ajax",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/Yjg3NTIxOWYtOTdhMS00NDRhLWI0MjMtNTlkOTEwOTAwNjFm"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "react-native",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/OWQ5M2RhNzUtMGRhMC00ZGU0LTk3M2YtZTVhMTUzN2RkYjlj"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "api server",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/MmZiMDJhNWYtMmVlYS00MzMxLWIwMjMtOTllNjEzZGVkYWMw"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "R",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/NDRmMTQ4NWItNjMzNy00MGZjLTg5MDAtZGRkODY1ZDI2YTNk"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "google cloud apis",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/MDUwNjFkYzMtNjg4Yi00MzA1LWJmYTUtYmU5M2JkZTc4NTBj"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "react",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/ZWYzZjU1ZjMtNGIzMS00OWUyLTg0MDMtYTExZGI0MWNmZDRj"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "js mapping",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/OGQ5NjgyYjktOWExMC00MDAzLTlkMWEtNTlhMDE1N2I4NGMw"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "bluetooth",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/MjMzMDYxNWUtMzAxMS00OTIyLWFiOGEtMTFlNGEzODVmZmVi"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "ios",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/OGU1MTdiNzItZmJlNi00MjUyLWE3ODQtM2IyMjYwNGU5ZTQ4"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "fullstack web",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/MTQzMzNlZjYtYjNiMy00NGVjLTg4YjctN2UyMmQ4OThhMDUz"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "curricular",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/ZDQ1NTAwZWYtYWQyOC00ZjRkLTgxMTctNGIzMWFiMzcwZDI1"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "html/css",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/MDc5N2VjNTItNzAyZC00Njg3LWJmYTEtYjJiMjhmZWM3NDkx"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "router",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/ODU5OGMxZjUtY2JhOC00ZDUwLWI4NmEtZGIwYTdmYjY0OTli"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "redux",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/YTYxN2RjMWQtM2M2My00NTlmLWJjZGItNDA0ZWZiNWI2Yzlj"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "scraping",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/YTE5ZDU1OTItZGY0Zi00ZjViLWFhNjAtMDU1M2U1NWM3OGQx"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "rails",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/YzkxMzM5NmUtMDRlNS00NjhlLWJhNTQtNGExNTkxMWMyMGNl"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "gatsby.js",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/NWY2OTYxMTctMDA2ZS00MzQyLWE4Y2EtMWJlNDE1ZDAzZTE0"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "microsoft apis",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/OGQ3ZDUxODktNDUxMi00YWU2LWJlM2UtZWMxYjU1ZjQ0NmU4"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "machine learning",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/ODgyNDI5NTMtMjU4MC00YTVmLWI0MmEtNWE2OWU4YzRiNGY4"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "sql",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/YjI3MjQyYTEtMzg5OC00NjQyLThkNTAtODFmNzdkNDU2MDEx"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "mobile-friendly",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/ZjdkNjc4ZjYtMDJmNC00NjQzLWFjZWYtMmU2Y2ZjYzI3MGZh"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "AI",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/M2MzZWMyMGEtMGRiYS00NzBlLThjOWEtOTc5YjJlNjIzZjQ2"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "openCV",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/NzRhYWQ2YzctYzdiZi00ZjI0LTkxMDctN2Q1NTZlZDVlM2Zi"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "maya/blender scripting",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/YTNlNGE1MDktZDI3ZS00MTY1LWE3ZDAtMzY4MjhiOTUyZTI3"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "c#",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/OGQ3ZDEwODktMGFlZC00MThmLTkyMTAtNTk4ZmZlNzhiZDQ0"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "ruby-on-rails",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/NGY0MzZjZDgtYmE0NS00ZGRhLThmZmYtMzcxMmYxYzg3MDdm"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "AWS",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/M2U0ZDkwNzktMTVmOC00OTM2LWEyNTUtZjZjMDBjODJmNThk"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "mechanical-turk",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/YjhjMWEwYWMtMDVmZi00N2IwLTkxYWUtYTQ2N2ZjMTRjMTAw"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "exploratory",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/ZTY2ZmVlZGEtZjgxNS00YTJiLWJiNmUtMTllMjU4MWZhYTU3"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "maya",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/NGZmOTY1MTQtNjVhZC00ZjAzLWE0YzItOTAzOTY1M2NlM2Ew"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "network scripting",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/ZTI0MTMzYjgtZmI0Ny00Njk2LTljMzMtYmE1NzZhODk5MjAy"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "network service apis",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/NTE0Mzc2NGItYTY0NS00YWMxLThkYTItN2NkYTEyMjIwMTQz"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "frontend web",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/NDI1OGVhNjAtZTVhNS00ZDkzLTg5ZTktZjAxZjA5MmE0ZmZj"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "webflow",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/YTkzMWU1NTItYWM0Ny00MmRlLTkzZDgtMDFmZDIxNTFkMTJm"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "python",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/M2RiYjYxOTItMGRhYy00YjZjLWE1YzctMmNjN2NiNWRlNzE0"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "jupyter notebook integration",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/Zjg0MTcwZDktYjkzZC00ODhiLTlmY2UtM2FjNzhiMTkyMjNl"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "django",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/MGU4NGE1ZDItYThmMS00NWFjLWIzNjYtZDdjN2Q4ZTRjM2Ix"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "bootstrap",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/MTRhZGZhNjItMjhlMS00MWU2LTllYmItZDgxMzVjMzJmMWNk"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "postgresql",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/YTA3ODI2NmItMTk5Mi00OWY4LThmNTAtYTA0MGE2NThlZTZj"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "oculus quest",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/NzBmYWZmMmMtMjI0Zi00OTRjLWJhZWEtZjgyYjc3MTI3ZmM4"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "AR",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/ZmE5MGJiZjAtNTUzNS00MzdlLWFkMmQtYjhmMTFlMWRlYmJk"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "optimization",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/OGNmZTdhOTYtNzViNi00ZDI1LWFjZDgtMDRlNWNjZDY1ZTUz"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "notion",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/MzA3MTYwYTktYzM4Yi00YTFhLTlkZGQtMWRkNGY0YTZlNGQy"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "spark",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/YmZmODYyYzctNjVlZS00OTJjLWJkYjUtODg1OWFjNWZlOTYx"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "data",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/NGE4OTAwNjctMGUyNC00OWVmLTljZmUtN2UyM2I2NTc2Mzg2"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "firebase",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/NzNjMGExOTctYjUwNi00YmRkLTg4MjUtZDc3MjFmMmFjNGE2"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "iot",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/MjNhYjAxMGMtZTA2NC00ZTQyLWJhMjEtOTU0YTU1ODZlODE4"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "aduino",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/YTQ2MTE5N2QtNWIwYi00YTc0LWEzYTQtN2VhNTRhNWM5YzM1"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "raspberry-pi",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/NDYxY2E4NDYtNDk2ZS00NmJlLTg2ZWYtM2YwYmZiYzcxZWY2"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "digital electronics",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/MDBjYWZiZWUtYTM0MC00OGM5LTkzOGItOWFkMWQ2NTI4Yzli"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "prototyping",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/ZTE1YzFjN2EtMjUzZC00NDhmLTgxMmEtYzNhMzNlYTYyYzQy"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "backend web",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/NDc2NWMyMWYtZjQ1Ny00MTJkLThjZjgtZTgzMmU4NzdjZGNk"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "development guidance",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/NzA5YjYxZTQtYzA4ZC00ZmEwLWExYTQtN2UxMTI5NWY0Zjc1"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "godot",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/YmQ0MWIzYmUtMjNhNy00NTNlLTk0ZjAtMDAxZGI0NWMxZWEy"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "scoping",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/NmE5ZTIyNDgtNzlhOC00NjI2LTljYjYtZjY3ZmZiZTdkZDQ0"
+        },
+        {
+          "color": "red",
+          "description": "",
+          "name": "framer",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/MmQxNDMyOGQtMjg4OS00MTI0LTgzZWUtN2RjMzE5NzRkMjgz"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "flutter",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ezZVTg/OTEyNWMyOTYtMGJmMy00OTlkLWIwN2ItNmFkODRlY2FmYTY4"
+        }
+      ],
+      "type": "multi_select"
+    },
+    "terms": {
+      "description": "",
+      "name": "terms",
+      "options": [
+        {
+          "color": "blue",
+          "description": "",
+          "name": "18W",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/NmZhNTBmMDgtNDlmYi00OWNkLTliNDItZjVhZDFlOGIxMzZi"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "18S",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/NTFhZjY1NzAtOGRjNC00MzFjLWEzMWEtZmFmNWViOTg4NGMy"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "18X",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/ZDc5OGNiY2ItOTNkOS00ZTdjLWI1MTItNzFmZWMwY2NkNjcy"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "18F",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/OGRmYzI4MDAtMDUyMS00ZGE3LTk2ZTgtOTMxNzQ3NmM0YTIz"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "19W",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/SDlkYw"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "19S",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/MDc0YTM5OGItYTBjMC00YmUwLTk5Y2MtMTY1ZjdlZmQ0NTA3"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "19X",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/MWQxZGViYTYtYjI2YS00ZDYxLTkyNzMtZTY0YzYxNjlhZTAw"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "19F",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/MGRiMGE4ZDUtMGMxZS00OGI1LWJlMDItM2UxOTg0ZWIzNDA3"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "20W",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/OWE0NGFhZjctMzgzMy00ODMwLWIxZTgtOWI1YmVjZmEyN2U5"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "20S",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/ODdiNWRhYzUtMjAyZS00ZWYxLWFkYmMtOTg0YmRiYjE0NjI3"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "20X",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/MDFiZWI5ZDQtNzM3Ni00OTY0LTg1YTAtMDMzODU0ZGQ5OTY5"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "20F",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/MTZlNTljMDctYmIzZS00ZWY2LWFlMmUtMGYzNmUwOWJiN2Fk"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "21W",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/MDkxOGQ2MDQtMmFjZS00MmNlLThmNzYtNzBlMThhYjk1NWY0"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "21S",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/ZGU2MThjMTYtMTdjOC00NGIzLWI2NDYtNWYzZjJhMTBkYmUz"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "21X",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/OGFjNjk2YzctY2IwNy00MDZiLWJhYjktZDFmMTZiYzg3ODRk"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "21F",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/ZGJlZjQ2MTItNDdmNS00NGYwLWJlNTAtM2FkYWZmYmYyMThl"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "22W",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/Yjc2NTdkM2EtYmRkOS00Mjg1LTg4NWMtODU1YTFiZmNhYWZj"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "22S",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/NzBlMGZjZmMtOGFkMS00YTM5LWJjYzYtZDAzNGFmNzk5NjFi"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "22X",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/MTgzNDZmZDktM2UxZC00MTczLTg5NWItYjg0OWU2MWIzOWVi"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "22F",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/ZTc1NGZjYmEtNjBhMS00NDgzLTljMTYtMTUyZTU5NDUyZjk5"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "23W",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/YzZhODM2ODYtNWExNi00YjY5LTk4NDAtNGJkODMxODRjMmVm"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "23S",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/Y2RmNzk2MTctZmU5OC00NmFhLWIwMmMtZWE0MjY3Y2UzNDFh"
+        },
+        {
+          "color": "green",
+          "description": "",
+          "name": "23X",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/Yzc5OTgxNTgtYjU3Zi00ZDViLWE3MzUtYjNkODk3YzAyMTc4"
+        },
+        {
+          "color": "orange",
+          "description": "",
+          "name": "23F",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/YmIzZWFlMTYtYTk3NS00MGQ3LTkyOTUtNGEzNjI2NzQwZTI3"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "24W",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/YTViNTcxNDEtMDk5YS00YmQ5LThjNjQtMWI3MzA4NmZjZTU1"
+        },
+        {
+          "color": "yellow",
+          "description": "",
+          "name": "24S",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/ZTM4ZDc4NzUtYTczMC00ZWZlLTk3ZWYtN2VhNmQ0NDM3MjBk"
+        },
+        {
+          "color": "brown",
+          "description": "",
+          "name": "24x",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/MTkzZTJjMTAtODlhYi00MTY2LWJlNGItZDFiMjI2M2UxNzg5"
+        },
+        {
+          "color": "purple",
+          "description": "",
+          "name": "24X",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/NmZiNDYzZTktNzU1NS00YmI3LWFjY2MtNTBiMmY5OThiNjlk"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "24F",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/YjAzMzEyMjUtMWY1NC00OTE2LTllODItMzc4YjM5YTU0ZTgz"
+        },
+        {
+          "color": "default",
+          "description": "",
+          "name": "25W",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/YWQ4YWE0NjgtZTNhYi00YTE0LTllN2QtMWQ2OTJlOTE5NzNl"
+        },
+        {
+          "color": "red",
+          "description": "",
+          "name": "25S",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/OTgwMDM4MWUtNjQ2MS00YzcxLWE2OTMtMDE4NmRlNDBhNjUz"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "25F",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/ZjBiNTMzNDQtMGEwNC00NDNkLTk5ZDItMjRkZTRkMTVjMWFk"
+        },
+        {
+          "color": "pink",
+          "description": "",
+          "name": "25X",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/ODI0NDBkMTctZjM2Ni00ZjhkLWIzM2ItZDk0YTIwNjY0MWJi"
+        },
+        {
+          "color": "red",
+          "description": "",
+          "name": "26W",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/NTkyY2ZhZjAtNWYzNC00YWI1LWI2MWQtNTAzYWQxZGY5YWMy"
+        },
+        {
+          "color": "blue",
+          "description": "",
+          "name": "26S",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/YzIzMzYxZTItY2MzYy00MmEwLTg3YzMtYmQ5NjVhMGY0MGRh"
+        },
+        {
+          "color": "gray",
+          "description": "",
+          "name": "26F",
+          "url": "collectionPropertyOption://127dae56-e7f7-4ef5-81ee-420ea3a837ad/ISlVcA/NDVlYmY0MzMtODU5NS00MWUzLTg3YTktNGM4M2U0OTgxZWFm"
+        }
+      ],
+      "type": "multi_select"
+    },
+    "\ud83d\udcd6 Partner Applications": {
+      "dataSourceUrl": "collection://8c0758db-e3ac-4963-88c2-ad1bc6c6d2eb",
+      "description": "",
+      "name": "\ud83d\udcd6 Partner Applications",
+      "propertyUrl": "collectionProperty://8c0758db-e3ac-4963-88c2-ad1bc6c6d2eb/QEE8Qw",
+      "type": "relation"
+    },
+    "\ud83d\udcdd SOWs": {
+      "dataSourceUrl": "collection://84fa19ea-44d2-47aa-abd7-af1b997be388",
+      "description": "",
+      "name": "\ud83d\udcdd SOWs",
+      "propertyUrl": "collectionProperty://84fa19ea-44d2-47aa-abd7-af1b997be388/aDxaQw",
+      "type": "relation"
+    },
+    "\ud83d\udcde Partner Contacts": {
+      "dataSourceUrl": "collection://2e32199a-868b-446d-87a7-2eeb12ca6155",
+      "description": "",
+      "name": "\ud83d\udcde Partner Contacts",
+      "propertyUrl": "collectionProperty://2e32199a-868b-446d-87a7-2eeb12ca6155/VWJkPQ",
+      "type": "relation"
+    }
+  },
+  "url": "collection://127dae56-e7f7-4ef5-81ee-420ea3a837ad",
+  "notion_page_id": "ca06d86b-bc36-49ba-9177-afbca41dc266",
+  "collection_id": "127dae56-e7f7-4ef5-81ee-420ea3a837ad"
+}
